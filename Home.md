@@ -86,7 +86,7 @@ If you wish to have weather information on your home screen you can do this by p
 
 ## License
 
-Source code is made available under the GPLv3 license, in the hope the code might be useful to others. See [LICENSE](LICENSE) for details.
+Source code is made available under the GPLv3 license, in the hope the code might be useful to others. See [LICENSE](https://github.com/evilbunny2008/weeWxWeatherApp/blob/master/LICENSE) for details.
 
 ## Credits
 
