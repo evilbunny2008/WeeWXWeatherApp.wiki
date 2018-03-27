@@ -40,9 +40,9 @@ wee_extension --install data-0.1.1-metric.tar.gz
 wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
 sudo nano /var/www/weewx/settings.txt
 ```
-You need to change the data= line to point to data.txt on your server which was completed in step 1, this is usually http://&lt;yourdomain&gt;.com/weewx/data.txt. You also have the option of pointing the radar= line to an image or animated image from the web, for possible radar images view our [list of radar sources](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/Radar-URLs). The third line, forecast= accepts a place name for forecasts. The fourth line, webcam=, is for a webcam image or motion jpeg. The fifth line, custom=, is for a webpage you want to include in the app, eg http://&lt;yourdomain&gt;.com/weewx/custom.html.
+You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
 
-Press ctrl+x to exit and save.
+Once your happy with your changes press ctrl+x to exit and save.
 
 ### Step 3, installing the app
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
@@ -69,11 +69,16 @@ For metric
 wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.0/data-0.1.1-metric.tar.gz
 wee_extension --install data-0.1.1-metric.tar.gz
 ```
+
 ### Settings.txt
 
-To let the app know where to download information from we have a meta config file with all the details. This saves a lot of typing, especially on radar URLs from WeatherUnderground. I have provided an example [settings.txt](https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt) file, you can save it to your website in the weewx website directory, this is usually /var/www/weewx/.
+```
+wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
+sudo nano /var/www/weewx/settings.txt
+```
+You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
 
-You then need to customise the settings file, using the example as a guide only. There are three lines in the file. The first is the URL to the data.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/data.txt. Secondly there is an option for an image or an animated image file for weather radar. For possible radar images view our [list of radar sources](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/Radar-URLs). The third line is for forecasts from [Yahoo! Weather API](https://www.yahoo.com/?ilc=401) and you just need to enter the town/city, state/province and country you want the forecast for. The fourth line, webcam=, is for a webcam image or motion jpeg. The fifth line, custom=, is for a webpage you want to include in the app, eg http://&lt;yourdomain&gt;.com/weewx/custom.html.
+Once your happy with your changes press ctrl+x to exit and save.
 
 ### Setting up the app
 
