@@ -53,7 +53,7 @@ On first boot the app will prompt you for the URL to your settings.txt file, thi
 
 ### Preparing weeWx
 
-Before you can use this app, you need to prepare weeWx with a custom template and a meta config file telling the app where to get data and radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
+Before you can use this app, you need to prepare weeWx with an extension and a meta config file telling the app where to get data and radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
 
 ### Installing the data extension
 
