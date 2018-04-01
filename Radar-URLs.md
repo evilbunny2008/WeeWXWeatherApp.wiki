@@ -23,7 +23,7 @@ Some useful defaults include the number of frames, I usually pick 12, and I usua
 
 You can easily get static images from the Bureau of Meteorology by going to their [radar page](http://www.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file. The BoM uses javascript to animate images which is problematic using it in an app.
 
-All BoM's radar data is available on Weather Underground, and they can produce zoomed in images not just regional overviews.
+All of BoM's radar data is available on Weather Underground, and they can produce animated and zoomed in images not just regional overviews.
 
 ## [NiederschlagsRadar - Germany](https://www.niederschlagsradar.de)
 
