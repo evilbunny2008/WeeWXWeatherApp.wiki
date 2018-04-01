@@ -1,4 +1,9 @@
-Below is a list of radar images that can be used in the app
+# Radar URLs
+
+  - [WeatherUnderground - US, Canada, Australia](#weatherunderground)
+  - [Bureau of Meteorology - Australia]
+
+Below is a list of radar images that have been tested in the app.
 
 ## [WeatherUnderground](https://wunderground.com)
 
