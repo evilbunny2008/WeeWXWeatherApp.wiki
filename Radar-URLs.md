@@ -21,10 +21,18 @@ Some useful defaults include the number of frames, I usually pick 12, and I usua
 
 <img width='300px' src='http://www.bom.gov.au/radar/IDR713.gif'>
 
+You can easily get static images from the Bureau of Meteorology by going to their [radar page](http://www.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file. The BoM uses javascript to animate images which is problematic using it in an app.
+
+All BoM's radar data is available on Weather Underground, and they can produce zoomed in images not just regional overviews.
+
 ## [NiederschlagsRadar - Germany](https://www.niederschlagsradar.de)
 
 <img width='300px' src='https://www.niederschlagsradar.de/image.ashx?type=loop3stunde&lightning=0&jaar=-3&regio=homepage&tijdid=201209281150&time='>
 
+https://www.niederschlagsradar.de/image.ashx?type=loop3stunde&lightning=0&jaar=-3&regio=homepage&tijdid=201209281150&time=
+
 ## [Meteo60 - France](https://www.meteo60.fr)
 
 <img width='300px' src='https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france.png'>
+
+https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france_animation.gif
