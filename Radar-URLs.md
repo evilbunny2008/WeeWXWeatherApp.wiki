@@ -3,6 +3,7 @@
   - [WeatherUnderground - US, Canada, Australia](#weatherunderground)
   - [Bureau of Meteorology - Australia](#bureau-of-meteorology---australia)
   - [NiederschlagsRadar - Germany](#niederschlagsradar---germany)
+  - [Meteo60 - France](#meteo60---france)
 
 Below is a list of radar images that have been tested in the app.
 
@@ -26,4 +27,4 @@ Some useful defaults include the number of frames, I usually pick 12, and I usua
 
 ## [Meteo60 - France](https://www.meteo60.fr)
 
-<img width='300px' src='https://www.meteo60.fr/satellites/animation-satellite-visible-france.gif'>
+<img width='300px' src='https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france.png'>
