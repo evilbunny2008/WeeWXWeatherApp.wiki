@@ -4,6 +4,12 @@ Below is a list of radar images that can be used in the app
 
 <img width='300px' src='https://radblast-mi.wunderground.com/cgi-bin/radar/WUNIDS_map?station=071&brand=wui&num=12&delay=75&type=A0Q&frame=0&scale=1&noclutter=0&lat=0&lon=0&label=you&showstorms=0&map.x=400&map.y=240&centerx=18&centery=1165&transx=-350&transy=850&showlabels=1&severe=0&rainsnow=0&lightning=0&smooth=0'>
 
+To get the URL for your area simply go to the radar page on [wunderground.com](https://www.wunderground.com/weather-radar/), choose the country, then pick the radar station you'd like weather information from the drop  down menu or just click it on the radar map.
+
+From there you can click the animate button if you want a time lapse image, rather than just the latest image. You can also pan and zoom in if desired and once you are sure you like the result, scroll to the bottom and right click on the "save image" link and paste that full link in your [settings.txt](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt) file.
+
+Some useful defaults include the number of frames, I usually pick 12, and I usually pick .75s for the frame delay, and labels are also useful especially if you want to zoom in.
+
 ## [Bureau of Meteorology - Australia](http://www.bom.gov.au)
 
 <img width='300px' src='http://www.bom.gov.au/radar/IDR713.gif'>
