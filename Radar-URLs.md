@@ -1,13 +1,13 @@
 # Radar URLs
 
-  - [WeatherUnderground - US, Canada, Australia](#weatherunderground)
+  - [WeatherUnderground - US, Canada, Australia](#weatherunderground----us-canada-australia)
   - [Bureau of Meteorology - Australia](#bureau-of-meteorology---australia)
   - [NiederschlagsRadar - Germany](#niederschlagsradar---germany)
   - [Meteo60 - France](#meteo60---france)
 
 Below is a list of radar images that have been tested in the app.
 
-## [WeatherUnderground](https://wunderground.com)
+## [WeatherUnderground -  US, Canada, Australia](https://www.wunderground.com/weather-radar/)
 
 <img width='300px' src='https://radblast-mi.wunderground.com/cgi-bin/radar/WUNIDS_map?station=071&brand=wui&num=12&delay=75&type=A0Q&frame=0&scale=1&noclutter=0&lat=0&lon=0&label=you&showstorms=0&map.x=400&map.y=240&centerx=18&centery=1165&transx=-350&transy=850&showlabels=1&severe=0&rainsnow=0&lightning=0&smooth=0'>
 
@@ -29,10 +29,10 @@ All of BoM's radar data is available on Weather Underground, and they can produc
 
 <img width='300px' src='https://www.niederschlagsradar.de/image.ashx?type=loop3stunde&lightning=0&jaar=-3&regio=homepage&tijdid=201209281150&time='>
 
-https://www.niederschlagsradar.de/image.ashx?type=loop3stunde&lightning=0&jaar=-3&regio=homepage&tijdid=201209281150&time=
+* https://www.niederschlagsradar.de/image.ashx?type=loop3stunde&lightning=0&jaar=-3&regio=homepage
 
 ## [Meteo60 - France](https://www.meteo60.fr)
 
 <img width='300px' src='https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france.png'>
 
-https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france_animation.gif
+* https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france_animation.gif
