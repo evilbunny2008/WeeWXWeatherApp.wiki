@@ -1,7 +1,8 @@
 # Radar URLs
 
   - [WeatherUnderground - US, Canada, Australia](#weatherunderground)
-  - [Bureau of Meteorology - Australia]
+  - [Bureau of Meteorology - Australia](#bureau-of-meteorology---australia)
+  - [NiederschlagsRadar - Germany](#niederschlagsradar---germany)
 
 Below is a list of radar images that have been tested in the app.
 
