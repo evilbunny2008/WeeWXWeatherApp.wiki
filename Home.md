@@ -8,7 +8,7 @@ Unlike general weather apps, which get data from third party websites, this app 
  - [Concise Instructions](#concise-instructions)
  - [Expanded Installation Instructions](#expanded-installation-instructions)
    - [Preparing weeWx](#preparing-weewx)
-   - [Installing Almanac](#moon-almanac-optional)
+   - [Installing Almanac (optional)](#moon-almanac-optional)
    - [Installing the data extension](#installing-the-data-extension)
    - [Settings.txt](#settingstxt)
    - [Setting up the app](#setting-up-the-app)
@@ -38,7 +38,7 @@ wee_extension --install data-0.1.2-metric.tar.gz
 ```
 ### Step 2, Moon Almanac (optional)
 
-If you would like to see moon rise/set information you need to install pyephem
+If you would like to see moon rise/set in the app, you just need to install pyephem
 ```
 sudo pip install pyephem
 ```
@@ -63,9 +63,9 @@ On first boot the app will prompt you for the URL to your settings.txt file, thi
 
 Before you can use this app, you need to prepare weeWx with an extension and a meta config file telling the app where to get data and radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
 
-### Moon Almanac (optional)
+### Almanac (optional)
 
-There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, to get this information you need to install pyephem, simply run the following command to enable it.
+There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, for more details on this check out [this link](https://pypi.python.org/pypi/ephem/). To get this add-on simply run the following command to enable it.
 ```
 sudo pip install pyephem
 ```
