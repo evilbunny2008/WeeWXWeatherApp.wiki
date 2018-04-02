@@ -8,6 +8,7 @@ Unlike general weather apps, which get data from third party websites, this app 
  - [Concise Instructions](#concise-instructions)
  - [Expanded Installation Instructions](#expanded-installation-instructions)
    - [Preparing weeWx](#preparing-weewx)
+   - [Installing Almanac](#moon-almanac-optional)
    - [Installing the data extension](#installing-the-data-extension)
    - [Settings.txt](#settingstxt)
    - [Setting up the app](#setting-up-the-app)
