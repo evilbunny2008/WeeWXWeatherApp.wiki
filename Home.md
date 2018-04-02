@@ -35,7 +35,14 @@ For metric
 wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.10/data-0.1.2-metric.tar.gz
 wee_extension --install data-0.1.2-metric.tar.gz
 ```
-### Step 2, create settings.txt
+### Step 2, Moon Almanac (optional)
+
+If you would like to see moon rise/set information you need to install pyephem
+```
+sudo pip install pyephem
+```
+
+### Step 3, create settings.txt
 ```
 wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
 sudo nano /var/www/weewx/settings.txt
@@ -44,7 +51,7 @@ You need to change the settings.txt to provide details about your weather statio
 
 Once your happy with your changes press ctrl+x to exit and save.
 
-### Step 3, installing the app
+### Step 4, installing the app
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
 On first boot the app will prompt you for the URL to your settings.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/settings.txt, once entered click save and in a few seconds you should be up and running.
@@ -54,6 +61,13 @@ On first boot the app will prompt you for the URL to your settings.txt file, thi
 ### Preparing weeWx
 
 Before you can use this app, you need to prepare weeWx with an extension and a meta config file telling the app where to get data and radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
+
+### Moon Almanac (optional)
+
+There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, to get this information you need to install pyephem, simply run the following command to enable it.
+```
+sudo pip install pyephem
+```
 
 ### Installing the data extension
 
