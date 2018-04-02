@@ -4,7 +4,7 @@ To let the app know from where to download information we use a meta configurati
 
 ## Data URL
 
-You then need to customise the settings file, using the default as a guide only. The data= line is the only required field, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/data.txt.
+Once downloaded and in place you need to customise the settings file, using the default as a guide only. The data= line is the only required field, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/data.txt.
 
 ## Radar URL
 
