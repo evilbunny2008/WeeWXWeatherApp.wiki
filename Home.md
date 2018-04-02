@@ -40,8 +40,7 @@ wee_extension --install data-0.1.2-metric.tar.gz
 
 If you would like to see moon rise/set in the app, you just need to install pyephem
 ```
-sudo apt-get install python-dev
-sudo apt-get install python-pip
+sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
@@ -69,8 +68,7 @@ Before you can use this app, you need to prepare weeWx with an extension and a m
 
 There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, for more details on this check out [this link](https://pypi.python.org/pypi/ephem/). To get this add-on simply run the following command to enable it.
 ```
-sudo apt-get install python-dev
-sudo apt-get install python-pip
+sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
