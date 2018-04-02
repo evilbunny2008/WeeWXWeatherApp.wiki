@@ -36,9 +36,9 @@ For metric
 wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.10/data-0.1.2-metric.tar.gz
 wee_extension --install data-0.1.2-metric.tar.gz
 ```
-### Step 2, Moon Almanac (optional)
+### Step 2, Almanac (optional)
 
-If you would like to see moon rise/set in the app, you just need to install pyephem
+If you would like to see moon rise/set in the app, you just need to install pyephem.
 ```
 sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
