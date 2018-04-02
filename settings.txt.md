@@ -1,7 +1,9 @@
 ## Overview
 
-To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [settings.txt](https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt) file, which you can which you can save to your website in the weewx website directory, this is usually saved as /var/www/weewx/settings.txt.
-
+To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [settings.txt](https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt) file, which you can save to your website in the weewx website directory, this is usually saved as /var/www/weewx/settings.txt.
+```
+wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
+```
 ## Data URL
 
 Once you download and save to your website you need to customise the settings file, using the default settings as a guide only. The data= line is the only required field, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/data.txt.
