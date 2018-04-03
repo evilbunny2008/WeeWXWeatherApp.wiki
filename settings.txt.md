@@ -18,7 +18,7 @@ The forecast= line is optional, and is used to get forecasts inside the app. You
 
 ## Webcam URL
 
-The webcam= line is optional, and is the url to a still jpeg image or motion jpeg file, that is then displayed in the app under the webcam tab. If you plan on using a motion jpeg file on a phone without wifi, be aware that this can chew up a lot of mobile data depending on your settings.
+The webcam= line is optional, and is the url to a still jpeg image or motion jpeg file, that is then displayed in the app under the webcam tab. To save on mobile data, only one image per update period is downloaded, the app will download images regardless, be aware that this can chew up a lot of mobile data depending on your update settings.
 
 ## Custom URL
 
