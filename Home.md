@@ -11,8 +11,10 @@ Unlike general weather apps, which get data from third party websites, this app 
    - [Almanac (optional)](#almanac-optional)
    - [Installing the data extension](#installing-the-data-extension)
    - [Settings.txt](#settingstxt)
+   - [Restarting weeWx](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
    - [Home Screen Widget](#home-screen-widget)
+   - [Notes about manual updates](#notes-about-manual-updates)
  - [License](#license)
  - [Credits](#credits)
 
@@ -114,6 +116,9 @@ sudo systemctl restart weewx
 ### Setting up the app
 
 Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;yourdomain&gt;.com/weewx/data.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
+
+### Notes about manual updates
+If you wish to do manual updates you can refresh the app data as often as needed by long clicking on the screen.
 
 ### Home Screen Widget
 
