@@ -44,7 +44,13 @@ sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
-### Step 3, create settings.txt
+### Step 3, Restarting weeWx
+You need to restart weeWx to make the above changes work.
+```
+sudo systemctl restart weewx
+```
+
+### Step 4, create settings.txt
 ```
 wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
 sudo nano /var/www/weewx/settings.txt
@@ -53,7 +59,7 @@ You need to change the settings.txt to provide details about your weather statio
 
 Once your happy with your changes press ctrl+x to exit and save.
 
-### Step 4, installing the app
+### Step 5, installing the app
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
 On first boot the app will prompt you for the URL to your settings.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/settings.txt, once entered click save and in a few seconds you should be up and running.
@@ -96,6 +102,14 @@ sudo nano /var/www/weewx/settings.txt
 You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
 
 Once your happy with your changes press ctrl+x to exit and save.
+
+### Restarting weeWx
+
+To make the above changes live you need to restart weeWx.
+
+```
+sudo systemctl restart weewx
+```
 
 ### Setting up the app
 
