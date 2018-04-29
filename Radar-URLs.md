@@ -19,7 +19,7 @@ Some useful defaults include the number of frames, I usually pick 12, and I usua
 
 ## [Bureau of Meteorology - Australia](http://www.bom.gov.au)
 
-<img width='300px' src='http://www.bom.gov.au/radar/IDR713.gif'>
+<img width='300px' src='http://www.bom.gov.au/radar/IDR033.gif'>
 
 You can easily get static images from the Bureau of Meteorology by going to their [radar page](http://www.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file. The BoM uses javascript to animate images which is problematic using it in an app.
 
