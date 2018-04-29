@@ -14,7 +14,13 @@ The radar= line is optional, and can be pointed to an still image or an animated
 
 ## Forecast Place Name
 
-The forecast= line is optional, and is used to get forecasts inside the app. You need to specify a town/city, state/province and country. That information is then used to get forecasts from the [Yahoo! Weather API](https://www.yahoo.com/news/weather/).
+### Yahoo Forecasts
+The forecast= line is optional, and is used to get forecasts inside the app. You need to specify a town/suburb, state/province and country. That information is then used to get forecasts from the [Yahoo! Weather API](https://www.yahoo.com/news/weather/).
+
+### Weatherzone Forecasts (Australia Only)
+If you would prefer to get forecasts from [WeatherZone.com.au](http://www.weatherzone.com.au) instead, you need to get the location ID from Weatherzone's website. The easiest way is to view the town/suburb and then mouse over the RSS icon and getting the lc= value. For example the location ID for [Sydney, NSW, AU](http://rss.weatherzone.com.au/?u=12994-1285&lt=aploc&lc=624&obs=0&fc=1&warn=0) is 624, the important bit is lc=624 part of the URI.
+
+Once you have the ID, save it as forecast=624. Finally you need to tell the app to use weatherzone instead of Yahoo and you do this by adding fctype=weatherzone to your settings.txt
 
 ## Webcam URL
 
