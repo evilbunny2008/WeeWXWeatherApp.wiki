@@ -30,13 +30,13 @@ In case you want the short version, below is the concise steps:
 ### Step 1, install the data extension for weeWx.
 For imperial
 ```
-wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.10/data-0.1.2-imperial.tar.gz
-wee_extension --install data-0.1.2-imperial.tar.gz
+https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/v0.2.21/data-0.2.21-imperial.tar.gz
+wee_extension --install data-0.2.21-imperial.tar.gz
 ```
 For metric
 ```
-wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.10/data-0.1.2-metric.tar.gz
-wee_extension --install data-0.1.2-metric.tar.gz
+wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/v0.2.21/data-0.2.21-metric.tar.gz
+wee_extension --install data-0.2.21-metric.tar.gz
 ```
 ### Step 2, Almanac (optional)
 
@@ -54,7 +54,7 @@ sudo systemctl restart weewx
 
 ### Step 4, create settings.txt
 ```
-wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
+wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/v0.2.21/settings.txt
 sudo nano /var/www/weewx/settings.txt
 ```
 You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
@@ -86,19 +86,19 @@ Firstly you need to install the data extension, this will automatically setup th
 
 For imperial
 ```
-wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.10/data-0.1.2-imperial.tar.gz
-wee_extension --install data-0.1.2-imperial.tar.gz
+https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/v0.2.21/data-0.2.21-imperial.tar.gz
+wee_extension --install data-0.2.21-imperial.tar.gz
 ```
 For metric
 ```
-wget https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.10/data-0.1.2-metric.tar.gz
-wee_extension --install data-0.1.2-metric.tar.gz
+https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/v0.2.21/data-0.2.21-metric.tar.gz
+wee_extension --install data-0.2.21-metric.tar.gz
 ```
 
 ### Settings.txt
 
 ```
-wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt
+wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/v0.2.21/settings.txt
 sudo nano /var/www/weewx/settings.txt
 ```
 You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
