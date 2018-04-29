@@ -59,7 +59,7 @@ sudo nano /var/www/weewx/settings.txt
 ```
 You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
 
-Once your happy with your changes press ctrl+x to exit and save.
+Once you're happy with your changes press ctrl+x to exit and save.
 
 ### Step 5, installing the app
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
@@ -103,7 +103,7 @@ sudo nano /var/www/weewx/settings.txt
 ```
 You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
 
-Once your happy with your changes press ctrl+x to exit and save.
+Once you're happy with your changes press ctrl+x to exit and save.
 
 ### Restarting weeWx
 
