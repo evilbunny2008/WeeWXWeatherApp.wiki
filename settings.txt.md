@@ -1,16 +1,28 @@
 ## Overview
 
-To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [settings.txt](https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.1.18/settings.txt) file, which you can save to your website in the weewx website directory, this is usually saved as /var/www/weewx/settings.txt.
+To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [settings.txt](https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/settings.txt) file, which you can save to your website in the weewx website directory, this is usually saved as /var/www/weewx/settings.txt.
+
 ```
-wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.2.21/settings.txt
+wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/settings.txt
 ```
+
+In the weeWx Weather App you can now use basic http auth as part of the URL of the settings.txt, eg https://&lt;username:password@example&gt;.com/weewx/settings.txt
+
 ## Data URL
 
-Once you download and save to your website you need to customise the settings file, using the default settings as a guide only. The data= line is the only required field, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/data.txt.
+Once you download and save to your website you need to customise the settings file, using the default settings as a guide only. The data= line is the only required key-pair, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually http://&lt;example&gt;.com/weewx/data.txt.
+
+You can also specify a username and password as part of the URL if you use basic http authentication, eg http://&lt;username:password@example&gt;.com/weewx/data.txt.
+
+## Radar Type
+
+The radtype= line is optional, and currently supports "image" and "webpage" values. With radtype=image you can specify a gif, jpg, and mjpeg URLs. Using radtype=webpage you are able to display a complete webpage and this can be used for things like mobile html pages showing rain radar, for example radar=http://m.bom.gov.au/nsw/sydney/radar/
 
 ## Radar URL
 
 The radar= line is optional, and can be pointed to a still image or an animated image gif file for weather radar which displays on the weather screen in the app. We have created a [list of radar images](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/Radar-URLs) that have been tested in the app.
+
+You can now use a full webpage if you set radtype=webpage 
 
 ## Forecast Place Name
 
