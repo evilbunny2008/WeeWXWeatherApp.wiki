@@ -10,13 +10,17 @@ In the weeWx Weather App you are now able to use basic http auth as part of the 
 
 ## Data URL
 
-Once you download and save to your website you need to customise the settings file, using the default settings as a guide only. The data= line is the only required key-pair, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually http://&lt;example&gt;.com/weewx/data.txt.
+Once you download and save to your website you need to customise the settings file, using the default settings as a guide only. The data= line is the only required key-pair, as that pulls in all the information from your weeWx setup. The data= line needs to be the URL to the data.txt file, this is usually https://&lt;example&gt;.com/weewx/data.txt.
 
-You can also specify a username and password as part of the URL if you use basic http authentication, eg http://&lt;username:password@example&gt;.com/weewx/data.txt.
+You can also specify a username and password as part of the URL if you use basic http authentication, eg https://&lt;username:password@example&gt;.com/weewx/data.txt.
 
 ## Radar Type
 
-The radtype= line is optional, and currently supports "image" and "webpage" values. With radtype=image you can specify a gif, jpg, and mjpeg URLs. Using radtype=webpage you are able to display a complete webpage and this can be used for things like mobile html pages showing rain radar, for example radar=http://m.bom.gov.au/nsw/sydney/radar/
+The radtype= line is optional, and currently supports "image" and "webpage" values. With radtype=image you can specify a gif, jpg, and mjpeg URLs. Using radtype=webpage you are able to display a complete webpage and this can be used for things like mobile html pages showing rain radar, for example:
+
+```
+radar=http://m.bom.gov.au/nsw/sydney/radar/
+```
 
 ## Radar URL
 
