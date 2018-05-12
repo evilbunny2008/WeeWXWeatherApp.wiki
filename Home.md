@@ -35,7 +35,7 @@ wee_extension --install data-imperial.tar.gz
 ```
 For metric
 ```
-wget -O data-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-metric.tar.gz
+wget -O data-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-metric.tar.gz
 wee_extension --install data-metric.tar.gz
 ```
 ### Step 2, Almanac (optional)
@@ -91,7 +91,7 @@ wee_extension --install data-imperial.tar.gz
 ```
 For metric
 ```
-wget -O data-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-metric.tar.gz
+wget -O data-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-metric.tar.gz
 wee_extension --install data-metric.tar.gz
 ```
 
