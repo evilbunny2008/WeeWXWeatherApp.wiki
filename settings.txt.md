@@ -6,7 +6,7 @@ To let the app know from where to download information we use a meta configurati
 wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/settings.txt
 ```
 
-In the weeWx Weather App you can now use basic http auth as part of the URL of the settings.txt, eg https://&lt;username:password@example&gt;.com/weewx/settings.txt
+In the weeWx Weather App you are now able to use basic http auth as part of the URL entered into the app, eg https://&lt;username:password@example&gt;.com/weewx/settings.txt
 
 ## Data URL
 
