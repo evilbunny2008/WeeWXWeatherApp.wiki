@@ -30,12 +30,12 @@ In case you want the short version, below is the concise steps:
 ### Step 1, install the data extension for weeWx.
 For imperial
 ```
-wget -O data-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-imperial.tar.gz
+wget -O data-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.12/data-imperial.tar.gz
 wee_extension --install data-imperial.tar.gz
 ```
 For metric
 ```
-wget -O data-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-metric.tar.gz
+wget -O data-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.12/data-metric.tar.gz
 wee_extension --install data-metric.tar.gz
 ```
 ### Step 2, Almanac (optional)
@@ -86,12 +86,12 @@ Firstly you need to install the data extension, this will automatically setup th
 
 For imperial
 ```
-wget -O data-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-imperial.tar.gz
+wget -O data-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.12/data-imperial.tar.gz
 wee_extension --install data-imperial.tar.gz
 ```
 For metric
 ```
-wget -O data-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.9/data-metric.tar.gz
+wget -O data-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.12/data-metric.tar.gz
 wee_extension --install data-metric.tar.gz
 ```
 
