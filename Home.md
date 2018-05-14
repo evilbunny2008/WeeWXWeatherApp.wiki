@@ -134,6 +134,4 @@ Big thanks to the [weeWx project](http://weewx.com), as this app wouldn't be pos
 
 Weather Icons from [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
 
-[Yahoo! Weather](https://www.yahoo.com/?ilc=401) Forecasts API
-
 This app is by [OdiousApps](https://odiousapps.com).
