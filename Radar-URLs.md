@@ -4,6 +4,7 @@
   - [Bureau of Meteorology - Australia](#bureau-of-meteorology---australia)
   - [NiederschlagsRadar - Germany](#niederschlagsradar---germany)
   - [Meteo60 - France](#meteo60---france)
+  - [Meteox.com - Europe](#meteoxcom---europe)
 
 Below is a list of radar images that have been tested in the app.
 
@@ -21,7 +22,7 @@ Some useful defaults include the number of frames, I usually pick 12, and I usua
 
 <img width='300px' src='http://www.bom.gov.au/radar/IDR033.gif'>
 
-You can easily get static images from the Bureau of Meteorology by going to their [radar page](http://www.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file. The BoM uses javascript to animate images which is problematic using it in an app.
+You can easily get static images from the Bureau of Meteorology by going to their [radar page](http://www.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file.
 
 All of BoM's radar data is available on Weather Underground, and they can produce animated and zoomed in images not just regional overviews.
 
@@ -36,3 +37,9 @@ All of BoM's radar data is available on Weather Underground, and they can produc
 <img width='300px' src='https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france.png'>
 
 * https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france_animation.gif
+
+## [Meteox.com - Europe](http://www.meteox.com)
+
+<img width='300px' src='http://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur'>
+
+* http://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur
