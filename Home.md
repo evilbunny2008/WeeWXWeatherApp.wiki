@@ -1,6 +1,6 @@
 ## weeWxWeatherApp -- A weather app for weeWx users
 
-Unlike general weather apps, which get data from third party websites, this app gets data from personal weather stations running [weeWx](http://weewx.com).
+Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWx](http://weewx.com).
 
 ## Contents
 
@@ -9,7 +9,7 @@ Unlike general weather apps, which get data from third party websites, this app 
  - [Expanded Installation Instructions](#expanded-installation-instructions)
    - [Preparing weeWx](#preparing-weewx)
    - [Almanac (optional)](#almanac-optional)
-   - [Installing the data extension](#installing-the-data-extension)
+   - [Installing the inigo extension](#installing-the-inigo-extension)
    - [Settings.txt](#settingstxt)
    - [Restarting weeWx](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
@@ -27,10 +27,10 @@ Unlike general weather apps, which get data from third party websites, this app 
 
 In case you want the short version, below is the concise steps:
 
-### Step 1, install the data extension for weeWx.
+### Step 1, install the inigo extension for weeWx.
 For imperial
 ```
-wget -O data-inigo.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.18/inigo-imperial.tar.gz
+wget -O inigo-inigo.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.18/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
@@ -70,7 +70,7 @@ On first boot the app will prompt you for the URL to your settings.txt file, thi
 
 ### Preparing weeWx
 
-Before you can use this app, you need to prepare weeWx with an extension and a meta config file telling the app where to get data and radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
+Before you can use the app, you need to prepare weeWx with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
 
 ### Almanac (optional)
 
@@ -80,9 +80,9 @@ sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
-### Installing the data extension
+### Installing the inigo extension
 
-Firstly you need to install the data extension, this will automatically setup the data.txt template and make suitable changes to weewx.conf which will then generate the data.txt file needed by the app. 
+Firstly you need to install the inigo extension, this will automatically setup the inigo.txt.tmpl and make suitable changes to weewx.conf which will then generate the inigo.txt file needed by the app. 
 
 For imperial
 ```
@@ -115,7 +115,7 @@ sudo systemctl restart weewx
 
 ### Setting up the app
 
-Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;yourdomain&gt;.com/weewx/data.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
+Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;yourdomain&gt;.com/weewx/inigo.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
 
 ### Notes about manual updates
 If you wish to do manual updates you can refresh the app screens by swiping down.
