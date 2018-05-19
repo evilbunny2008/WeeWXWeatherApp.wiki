@@ -10,7 +10,7 @@ Unlike general weather apps, which get information from third party websites, th
    - [Preparing weeWx](#preparing-weewx)
    - [Almanac (optional)](#almanac-optional)
    - [Installing the inigo extension](#installing-the-inigo-extension)
-   - [Inigo-Settings.txt](#inigo-settingstxt)
+   - [InigoSettings.txt](#InigoSettings.txt)
    - [Restarting weeWx](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
    - [Home Screen Widget](#home-screen-widget)
