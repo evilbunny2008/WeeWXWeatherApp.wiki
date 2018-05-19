@@ -57,7 +57,7 @@ sudo systemctl restart weewx
 wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.19/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
-You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/inigo-settings.txt)
+You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/InigoSettings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
@@ -101,7 +101,7 @@ wee_extension --install inigo-metric.tar.gz
 wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.19/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
-You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/inigo-settings.txt)
+You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/InigoSettings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
