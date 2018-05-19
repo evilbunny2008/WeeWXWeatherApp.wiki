@@ -86,8 +86,8 @@ Firstly you need to install the inigo extension, this will automatically setup t
 
 For imperial
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.19/inigo-metric.tar.gz
-wee_extension --install inigo-metric.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.19/inigo-imperial.tar.gz
+wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
