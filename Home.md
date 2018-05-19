@@ -10,7 +10,7 @@ Unlike general weather apps, which get information from third party websites, th
    - [Preparing weeWx](#preparing-weewx)
    - [Almanac (optional)](#almanac-optional)
    - [Installing the inigo extension](#installing-the-inigo-extension)
-   - [Settings.txt](#settingstxt)
+   - [Inigo-Settings.txt](#inigo-settingstxt)
    - [Restarting weeWx](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
    - [Home Screen Widget](#home-screen-widget)
@@ -52,19 +52,19 @@ You need to restart weeWx to make the above changes work.
 sudo systemctl restart weewx
 ```
 
-### Step 4, create settings.txt
+### Step 4, create inigo-settings.txt
 ```
-wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.18/settings.txt
-sudo nano /var/www/weewx/settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.19/inigo-settings.txt
+sudo nano /var/www/weewx/inigo-settings.txt
 ```
-You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
+You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/inigo-settings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
 ### Step 5, installing the app
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
-On first boot the app will prompt you for the URL to your settings.txt file, this is usually http://&lt;yourdomain&gt;.com/weewx/settings.txt, once entered click save and in a few seconds you should be up and running.
+On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually http://&lt;example&gt;.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
 
 ## Expanded Installation Instructions
 
@@ -95,13 +95,13 @@ wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/rel
 wee_extension --install inigo-metric.tar.gz
 ```
 
-### Settings.txt
+### Inigo-Settings.txt
 
 ```
-wget -O /var/www/weewx/settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.18/settings.txt
-sudo nano /var/www/weewx/settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.19/inigo-settings.txt
+sudo nano /var/www/weewx/inigo-settings.txt
 ```
-You need to change the settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/settings.txt)
+You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/inigo-settings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
@@ -115,7 +115,7 @@ sudo systemctl restart weewx
 
 ### Setting up the app
 
-Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;yourdomain&gt;.com/weewx/inigo.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
+Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;example&gt;.com/weewx/inigo-data.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
 
 ### Notes about manual updates
 If you wish to do manual updates you can refresh the app screens by swiping down.
