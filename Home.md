@@ -158,6 +158,10 @@ Source code is made available under the GPLv3 license, in the hope the code migh
 
 Big thanks to the [weeWx project](http://weewx.com), as this app wouldn't be possible otherwise.
 
+Thanks to Gary for creating the since.py file.
+
 Weather Icons from [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
+
+This app gets forecasts from [Yahoo! Weather](https://www.yahoo.com/?ilc=401) and [WeatherZone](http://www.weatherzone.com.au)
 
 This app is by [OdiousApps](https://odiousapps.com).
