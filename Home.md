@@ -11,7 +11,7 @@ Unlike general weather apps, which get information from third party websites, th
    - [Almanac (optional)](#almanac-optional)
    - [Installing the inigo extension](#installing-the-inigo-extension)
    - [Inigo-Settings.txt](#inigo-settingstxt)
-   - [Using offset rain times](#using-offset-rain-times)
+   - [Using offset rain times (optional)](#using-offset-rain-times-optional)
    - [Restarting weeWx](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
    - [Home Screen Widget](#home-screen-widget)
@@ -62,7 +62,7 @@ You need to change the inigo-settings.txt to provide details about your weather 
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
-### Using offset rain times (optional)
+### Step 5, using offset rain times (optional)
 
 Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.py and paste the following into it:
 
@@ -74,7 +74,7 @@ $since($hour=9).rain.sum.formatted|9am|#slurp
 #end if
 ```
 
-### Step 5, installing the app
+### Step 6, installing the app
 
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
@@ -109,7 +109,7 @@ wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/rel
 wee_extension --install inigo-metric.tar.gz
 ```
 
-### Using offset rain times
+### Using offset rain times (optional)
 
 Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.py and paste the following into it:
 
