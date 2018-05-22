@@ -11,10 +11,11 @@ Unlike general weather apps, which get information from third party websites, th
    - [Almanac (optional)](#almanac-optional)
    - [Installing the inigo extension](#installing-the-inigo-extension)
    - [Inigo-Settings.txt](#inigo-settingstxt)
+   - [Using offset rain times](#using-offset-rain-times)
    - [Restarting weeWx](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
    - [Home Screen Widget](#home-screen-widget)
-   - [Notes about manual updates](#notes-about-manual-updates)
+   - [Notes about manual updates](#notes-about-manual-data-updates-in-the-app)
  - [License](#license)
  - [Credits](#credits)
 
@@ -61,7 +62,20 @@ You need to change the inigo-settings.txt to provide details about your weather 
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
+### Using offset rain times (optional)
+
+Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.py and paste the following into it:
+
+```
+#if $varExists('since')
+$since($hour=9).rain.sum.formatted|9am|#slurp
+#else
+||#slurp
+#end if
+```
+
 ### Step 5, installing the app
+
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
 On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually http://&lt;example&gt;.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
@@ -80,9 +94,9 @@ sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
-### Installing the inigo extension
+### Installing the Inigo extension
 
-Firstly you need to install the inigo extension, this will automatically setup the inigo.txt.tmpl and make suitable changes to weewx.conf which will then generate the inigo.txt file needed by the app. 
+Firstly you need to install the Inigo extension, this will automatically setup the inigo.txt.tmpl and make suitable changes to weewx.conf which will then generate the inigo-data.txt file needed by the app. 
 
 For imperial
 ```
@@ -93,6 +107,18 @@ For metric
 ```
 wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.20/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
+```
+
+### Using offset rain times
+
+Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.py and paste the following into it:
+
+```
+#if $varExists('since')
+$since($hour=9).rain.sum.formatted|9am|#slurp
+#else
+||#slurp
+#end if
 ```
 
 ### Inigo-Settings.txt
