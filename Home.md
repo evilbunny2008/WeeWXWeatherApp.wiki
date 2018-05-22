@@ -117,7 +117,7 @@ sudo systemctl restart weewx
 
 Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;example&gt;.com/weewx/inigo-data.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
 
-### Notes about manual updates
+### Notes about manual data updates in the app
 If you wish to do manual updates you can refresh the app screens by swiping down.
 
 ### Home Screen Widget
