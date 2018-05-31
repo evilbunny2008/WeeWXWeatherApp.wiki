@@ -31,12 +31,12 @@ In case you want the short version, below is the concise steps:
 ### Step 1, install the inigo extension for weeWx.
 For imperial
 ```
-wget -O inigo-inigo.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.21/inigo-imperial.tar.gz
+wget -O inigo-inigo.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.21/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
 ```
 ### Step 2, Almanac (optional)
@@ -68,9 +68,9 @@ Historically rainfall is measured in Australia at 9am, so it's useful for compar
 
 ```
 #if $varExists('since')
-$since($hour=9).rain.sum.formatted|9am|#slurp
+$since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatted|9am|#slurp
 #else
-||#slurp
+|||#slurp
 #end if
 ```
 
@@ -100,12 +100,12 @@ Firstly you need to install the Inigo extension, this will automatically setup t
 
 For imperial
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.21/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.3.21/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
 ```
 
@@ -115,9 +115,9 @@ Historically rainfall is measured in Australia at 9am, so it's useful for compar
 
 ```
 #if $varExists('since')
-$since($hour=9).rain.sum.formatted|9am|#slurp
+$since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatted|9am|#slurp
 #else
-||#slurp
+|||#slurp
 #end if
 ```
 
