@@ -9,7 +9,7 @@ Unlike general weather apps, which get information from third party websites, th
  - [Expanded Installation Instructions](#expanded-installation-instructions)
    - [Preparing weeWx](#preparing-weewx)
    - [Almanac (optional)](#almanac-optional)
-   - [Installing the inigo extension](#installing-the-inigo-extension)
+   - [Installing the Inigo data extension](#installing-the-inigo-data-extension)
    - [Inigo-Settings.txt](#inigo-settingstxt)
    - [Using offset rain times (optional)](#using-offset-rain-times-optional)
    - [Restarting weeWx](#restarting-weewx)
@@ -28,10 +28,10 @@ Unlike general weather apps, which get information from third party websites, th
 
 In case you want the short version, below is the concise steps:
 
-### Step 1, install the inigo extension for weeWx.
+### Step 1, install the Inigo extension for weeWx.
 For imperial
 ```
-wget -O inigo-inigo.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
@@ -94,9 +94,9 @@ sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
-### Installing the Inigo extension
+### Installing the Inigo data extension
 
-Firstly you need to install the Inigo extension, this will automatically setup the inigo.txt.tmpl and make suitable changes to weewx.conf which will then generate the inigo-data.txt file needed by the app. 
+Firstly you need to install the Inigo data extension, this will automatically create the inigo-data.txt.tmpl and make suitable changes to weewx.conf which will then generate the inigo-data.txt file needed by the app. 
 
 For imperial
 ```
