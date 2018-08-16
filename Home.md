@@ -31,12 +31,12 @@ In case you want the short version, below is the concise steps:
 ### Step 1, install the Inigo extension for weeWx.
 For imperial
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
 ```
 ### Step 2, Almanac (optional)
@@ -55,7 +55,7 @@ sudo systemctl restart weewx
 
 ### Step 4, create inigo-settings.txt
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
 You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/InigoSettings.txt)
@@ -100,12 +100,12 @@ Firstly you need to install the Inigo data extension, this will automatically cr
 
 For imperial
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
 ```
 
@@ -124,7 +124,7 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 ### Inigo-Settings.txt
 
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.0/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
 You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/InigoSettings.txt)
