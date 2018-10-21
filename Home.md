@@ -1,18 +1,18 @@
-## weeWxWeatherApp -- A weather app for weeWx users
+## weeWXWeatherApp -- A weather app for weeWX users
 
-Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWx](http://weewx.com).
+Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWX](http://weeWX.com).
 
 ## Contents
 
  - [Screen Shots](#screen-shots)
  - [Concise Instructions](#concise-instructions)
  - [Expanded Installation Instructions](#expanded-installation-instructions)
-   - [Preparing weeWx](#preparing-weewx)
+   - [Preparing weeWX](#preparing-weewx)
    - [Almanac (optional)](#almanac-optional)
    - [Installing the Inigo data extension](#installing-the-inigo-data-extension)
    - [Inigo-Settings.txt](#inigo-settingstxt)
    - [Using offset rain times (optional)](#using-offset-rain-times-optional)
-   - [Restarting weeWx](#restarting-weewx)
+   - [Restarting weeWX](#restarting-weewx)
    - [Setting up the app](#setting-up-the-app)
    - [Home Screen Widget](#home-screen-widget)
    - [Notes about manual updates](#notes-about-manual-data-updates-in-the-app)
@@ -21,22 +21,22 @@ Unlike general weather apps, which get information from third party websites, th
 
 ## Screen Shots
 
-<img width="300px" src="https://github.com/evilbunny2008/weeWxWeatherApp/blob/master/screenshots/Screenshot_20180326-215718.jpg"> <img width="300px" src="https://github.com/evilbunny2008/weeWxWeatherApp/blob/master/screenshots/Screenshot_20180326-215733.jpg"> <img width="300px" src="https://github.com/evilbunny2008/weeWxWeatherApp/blob/master/screenshots/Screenshot_20180326-215809.jpg">
-<img width="300px" src="https://raw.githubusercontent.com/evilbunny2008/weeWxWeatherApp/master/screenshots/Screenshot_20180321-104407.jpg"><br>
+<img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/raw/master/screenshots/Screenshot_20181021-181146.jpg"> <img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/Screenshot_20181021-181157.jpg"> <img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/Screenshot_20181021-181214.jpg">
+<img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/Screenshot_20181021-181247.jpg"><br>
 
 ## Concise Instructions
 
 In case you want the short version, below is the concise steps:
 
-### Step 1, install the Inigo extension for weeWx.
+### Step 1, install the Inigo extension for weeWX.
 For imperial
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.11/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.11/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
 ```
 ### Step 2, Almanac (optional)
@@ -47,18 +47,18 @@ sudo apt-get -y install python-dev python-pip
 sudo pip install pyephem
 ```
 
-### Step 3, Restarting weeWx
-You need to restart weeWx to make the above changes work.
+### Step 3, Restarting weeWX
+You need to restart weeWX to make the above changes work.
 ```
 sudo systemctl restart weewx
 ```
 
 ### Step 4, create inigo-settings.txt
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.11/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
-You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/InigoSettings.txt)
+You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWXWeatherApp/wiki/InigoSettings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
@@ -82,9 +82,9 @@ On first boot the app will prompt you for the URL to your inigo-settings.txt fil
 
 ## Expanded Installation Instructions
 
-### Preparing weeWx
+### Preparing weeWX
 
-Before you can use the app, you need to prepare weeWx with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWx, you can find more details on the [weeWx website](http://weewx.com/downloads/).
+Before you can use the app, you need to prepare weeWX with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWX, you can find more details on the [weeWX website](http://weewx.com/downloads/).
 
 ### Almanac (optional)
 
@@ -100,12 +100,12 @@ Firstly you need to install the Inigo data extension, this will automatically cr
 
 For imperial
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.11/inigo-imperial.tar.gz
 wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.11/inigo-metric.tar.gz
 wee_extension --install inigo-metric.tar.gz
 ```
 
@@ -124,16 +124,16 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 ### Inigo-Settings.txt
 
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWxWeatherApp/releases/download/0.4.11/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.11/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
-You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWxWeatherApp/wiki/InigoSettings.txt)
+You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWXWeatherApp/wiki/InigoSettings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
-### Restarting weeWx
+### Restarting weeWX
 
-To make the above changes live you need to restart weeWx.
+To make the above changes live you need to restart weeWX.
 
 ```
 sudo systemctl restart weewx
@@ -148,15 +148,15 @@ If you wish to do manual updates you can refresh the app screens by swiping down
 
 ### Home Screen Widget
 
-If you wish to have weather information on your home screen you can do this by pressing and holding on a blank area of your home screen, then select widgets, finally scroll down to weeWx Weather App, and it's a 2x1 widget. If you want up to date weather information you need to allow background downloading enabled in the app, otherwise the widget will only update when the app is running. Auto updates are enabled by default.
+If you wish to have weather information on your home screen you can do this by pressing and holding on a blank area of your home screen, then select widgets, finally scroll down to weeWX Weather App, and it's a 2x1 widget. If you want up to date weather information you need to allow background downloading enabled in the app, otherwise the widget will only update when the app is running. Auto updates are enabled by default.
 
 ## License
 
-Source code is made available under the GPLv3 license, in the hope the code might be useful to others. See [LICENSE](https://github.com/evilbunny2008/weeWxWeatherApp/blob/master/LICENSE) for details.
+Source code is made available under the GPLv3 license, in the hope the code might be useful to others. See [LICENSE](https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/LICENSE) for details.
 
 ## Credits
 
-Big thanks to the [weeWx project](http://weewx.com), as this app wouldn't be possible otherwise.
+Big thanks to the [weeWX project](http://weewx.com), as this app wouldn't be possible otherwise.
 
 Thanks to Gary for creating the since.py file.
 
