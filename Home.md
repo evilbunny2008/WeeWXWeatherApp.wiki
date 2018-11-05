@@ -64,7 +64,7 @@ Once you're happy with your changes press ctrl+x to exit and save.
 
 ### Step 5, using offset rain times (optional)
 
-Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.py and paste the following into it:
+Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.tmpl and paste the following into it:
 
 ```
 #if $varExists('since')
@@ -111,7 +111,7 @@ wee_extension --install inigo-metric.tar.gz
 
 ### Using offset rain times (optional)
 
-Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.py and paste the following into it:
+Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.tmpl and paste the following into it:
 
 ```
 #if $varExists('since')
