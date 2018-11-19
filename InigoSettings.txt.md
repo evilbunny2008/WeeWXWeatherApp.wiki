@@ -55,7 +55,9 @@ forecast=624
 ### YR.no Forecasts
 You can now use forecasts from [YR.no](https://www.yr.no/) in the app, but you need to find the full URL to the forecast.xml file.
 
-To do this simply go to the yr.no website, then search for a place and then scroll down to and click on "Free Weather Data". From there you need to scroll down the page to "XML Forecast". Once there copy the URL of the forecast.xml link and finally paste the link in your inigo-settings.txt file and set fctype=yr.no.
+To do this simply go to the yr.no website, then search for a place and then scroll down to and click on "Free Weather Data". From there you need to scroll down the page to "XML Forecast". Once there copy the URL of the forecast.xml link.
+
+Finally paste the link in your inigo-settings.txt file and set fctype=yr.no.
 
 ```
 fctype=yr.no
