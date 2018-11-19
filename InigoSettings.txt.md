@@ -32,7 +32,7 @@ radtype=image
 radar=http://www.bom.gov.au/radar/IDR713.gif
 ```
 
-## Forecast Place Name
+## Forecast Setting
 
 ### Yahoo Forecasts
 The forecast= line is optional, and is used to get forecasts inside the app. You need to specify a town/suburb name, state/province name and country. That information is then used to get forecasts from the [Yahoo! Weather API](https://www.yahoo.com/news/weather/).
@@ -43,13 +43,23 @@ forecast=Sydney, NSW, AU
 ```
 
 ### Weatherzone Forecasts
-If you would prefer to get forecasts from [WeatherZone.com.au](http://www.weatherzone.com.au/world/) instead, you need to get the location ID from Weatherzone's website. The easiest way is to search for the town/suburb and then mouse over the RSS icon and get the lc= value. For example the location ID for [Sydney, NSW, AU](http://rss.weatherzone.com.au/?u=12994-1285&lt=aploc&lc=624&obs=0&fc=1&warn=0) is 624, the important bit of the link is lc=624 part of the URI.
+If you would prefer to get forecasts from [WeatherZone.com.au](https://www.weatherzone.com.au/world/), you need to get the location ID from Weatherzone's website. The easiest way is to search for the town/suburb and then mouse over the RSS icon and get the lc= value. For example the location ID for [Sydney, NSW, AU](https://rss.weatherzone.com.au/?u=12994-1285&lt=aploc&lc=624&obs=0&fc=1&warn=0) is 624, the important bit of the link is lc=624 part of the URI.
 
 Once you have the ID, save it as forecast=624. Finally you need to tell the app to use weatherzone instead of Yahoo and you do this by adding fctype=weatherzone to your inigo-settings.txt
 
 ```
 fctype=weatherzone
 forecast=624
+```
+
+### YR.no Forecasts
+You can now use forecasts from [YR.no](https://www.yr.no/) in the app, but you need to find the full URL to the forecast.xml file.
+
+To do this simply go to the yr.no website, then search for a place and then scroll down to and click on "Free Weather Data". From there you need to scroll down the page to "XML Forecast". Once there copy the URL of the forecast.xml link and finally paste the link in your inigo-settings.txt file and set fctype=yr.no.
+
+```
+fctype=yr.no
+forecast=https://www.yr.no/place/Australia/New_South_Wales/Sydney/forecast.xml
 ```
 
 ## Webcam URL
