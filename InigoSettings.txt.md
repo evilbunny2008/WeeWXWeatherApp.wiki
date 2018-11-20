@@ -8,6 +8,7 @@
    - [Yahoo! Forecasts](#yahoo-forecasts)
    - [Weatherzone Forecasts](#weatherzone-forecasts)
    - [YR.no Forecasts](#yrno-forecasts)
+   - [Australian Bureau of Meteorology](#australian-bureau-of-meteorology-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -75,6 +76,25 @@ Finally paste the link in your inigo-settings.txt file and set fctype=yr.no.
 ```
 fctype=yr.no
 forecast=https://www.yr.no/place/Australia/New_South_Wales/Sydney/forecast.xml
+```
+### Australian Bureau of Meteorology Forecasts
+To use BoM's forecasts you first need to get the state file ID number from the table below. 
+
+|State        |File ID |
+|-------------|--------|
+|NSW &amp; ACT|IDN11060|
+|NT           |IDD10207|
+|QLD          |IDQ11295|
+|SA           |IDS10044|
+|Tas          |IDT16710|
+|Vic          |IDV10753|
+|WA           |IDW14199|
+
+Then put that ID number and the nearest town or suburb name into the settings file as follows:
+
+```
+fctype=bom.gov.au
+forecast=IDN11060,Sydney
 ```
 
 ## Webcam URL
