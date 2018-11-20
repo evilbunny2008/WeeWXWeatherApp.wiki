@@ -90,12 +90,14 @@ To use BoM's forecasts you first need to get the state file ID number from the t
 |Vic          |IDV10753|
 |WA           |IDW14199|
 
-Then put that ID number and the nearest town or suburb name into the settings file as follows:
+Then put that ID number and the nearest town or suburb name into the settings file separated by a comma as follows:
 
 ```
 fctype=bom.gov.au
 forecast=IDN11060,Sydney
 ```
+
+Note: the XML files the BoM produces are quite large and only get updated a few times a day. By default the app grabs forecast updates every 2 hours when the app is open.
 
 ## Webcam URL
 
