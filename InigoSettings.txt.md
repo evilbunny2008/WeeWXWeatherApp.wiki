@@ -79,7 +79,7 @@ fctype=yr.no
 forecast=https://www.yr.no/place/Australia/New_South_Wales/Sydney/forecast.xml
 ```
 ### Australian Bureau of Meteorology Forecasts
-To use BoM's forecasts you first need to get the state file ID number from the table below. 
+The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use BoM's forecasts you first need to get the state file ID number from the table below. 
 
 |State        |File ID |
 |-------------|--------|
@@ -101,7 +101,7 @@ forecast=IDN11060,Sydney
 Note: the XML files the BoM produces are quite large and only get updated a few times a day. By default the app grabs forecast updates every 2 hours when the app is open.
 
 ### World Meteorology Organisation Forecasts
-The WMO collates data from the various governments around the world and publishes these on their website. To use WMO's forecasts you first need to get the city ID number from the [WMO's website](https://worldweather.wmo.int/en/json/full_city_list.txt). Once you have the city ID you can put that in your settings file.
+The [WMO](https://worldweather.wmo.int/en/home.html) collates data from the various governments around the world and publishes these on their website. To use WMO's forecasts you first need to get the city ID number from the [WMO's website](https://worldweather.wmo.int/en/json/full_city_list.txt). Once you have the city ID you can put that in your settings file.
 
 ```
 fctype=wmo.int
