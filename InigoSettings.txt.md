@@ -9,6 +9,7 @@
    - [Weatherzone Forecasts](#weatherzone-forecasts)
    - [YR.no Forecasts](#yrno-forecasts)
    - [Australian Bureau of Meteorology](#australian-bureau-of-meteorology-forecasts)
+   - [World Meteorology Organisation Forecasts](#world-meteorology-organisation-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -98,6 +99,14 @@ forecast=IDN11060,Sydney
 ```
 
 Note: the XML files the BoM produces are quite large and only get updated a few times a day. By default the app grabs forecast updates every 2 hours when the app is open.
+
+### World Meteorology Organisation Forecasts
+The WMO collates data from the various governments around the world and publishes these on their website. To use WMO's forecasts you first need to get the city ID number from the [WMO's website](https://worldweather.wmo.int/en/json/full_city_list.txt). Once you have the city ID you can put that in your settings file.
+
+```
+fctype=wmo.int
+forecast=300
+```
 
 ## Webcam URL
 
