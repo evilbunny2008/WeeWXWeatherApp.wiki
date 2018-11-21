@@ -48,9 +48,10 @@ radar=http://www.bom.gov.au/radar/IDR713.gif
 ```
 
 ## Forecast Setting
+The forecast= line is optional, and is used to get forecasts inside the app.
 
 ### Yahoo Forecasts
-The forecast= line is optional, and is used to get forecasts inside the app. You need to specify a town/suburb name, state/province name and country. That information is then used to get forecasts from the [Yahoo! Weather API](https://www.yahoo.com/news/weather/).
+To use Yahoo Forecasts you need to specify a town/suburb name, state/province name and country. That information is then used to get forecasts from the [Yahoo! Weather API](https://www.yahoo.com/news/weather/).
 
 ```
 fctype=Yahoo
@@ -78,6 +79,7 @@ Finally paste the link in your inigo-settings.txt file and set fctype=yr.no.
 fctype=yr.no
 forecast=https://www.yr.no/place/Australia/New_South_Wales/Sydney/forecast.xml
 ```
+
 ### Australian Bureau of Meteorology Forecasts
 The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use BoM's forecasts you first need to get the state file ID number from the table below. 
 
@@ -98,7 +100,7 @@ fctype=bom.gov.au
 forecast=IDN11060,Sydney
 ```
 
-Note: the XML files the BoM produces are quite large and only get updated a few times a day. By default the app grabs forecast updates every 2 hours when the app is open.
+WARNING: the XML files the BoM produces are quite large (~650kB for NSW) as they have all places in each state listed.
 
 ### World Meteorology Organisation Forecasts
 The [WMO](https://worldweather.wmo.int/en/home.html) collates data from the various governments around the world and publishes these on their website. To use WMO's forecasts you first need to get the city ID number from the [WMO's website](https://worldweather.wmo.int/en/json/full_city_list.txt). Once you have the city ID you can put that in your settings file.
