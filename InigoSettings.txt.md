@@ -10,6 +10,7 @@
    - [YR.no Forecasts](#yrno-forecasts)
    - [Australian Bureau of Meteorology](#australian-bureau-of-meteorology-forecasts)
    - [World Meteorology Organisation Forecasts](#world-meteorology-organisation-forecasts)
+   - [Weather.gov Forecasts]()
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -108,6 +109,14 @@ The [WMO](https://worldweather.wmo.int/en/home.html) collates data from the vari
 ```
 fctype=wmo.int
 forecast=300
+```
+
+### Weather.gov Forecasts
+[NOAA](https://www.noaa.gov) produces forecasts for the US and it's territories, to get these forecasts in the app simply go to [weather.gov](https://www.weather.gov) and search for your town or city. Simple point and click on the map or use the search box at the top-left of the page. Once you have your area showing take the URL in the URL bar and paste it into the settings file. For example, to use Central Park, NYC, NY, you would use the following:
+
+```
+fctype=weather.gov
+forecast=https://forecast.weather.gov/MapClick.php?lon=-73.96&lat=40.79
 ```
 
 ## Webcam URL
