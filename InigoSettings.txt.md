@@ -119,6 +119,14 @@ fctype=weather.gov
 forecast=https://forecast.weather.gov/MapClick.php?lon=-73.96&lat=40.79
 ```
 
+### Weather.gc.ca Forecasts
+Forecasts produced by [Environment Canada](https://www.weather.gc.ca) produces forecasts for Canada and you can get these forecasts in the app by simply going to [weather.gc.ca](https://www.weather.gc.ca/canada_e.html) and search for your town or city. Once you have the location copy and paste the url into the settings file. For example, to have forecasts for Vancouver, BC, you would use the following:
+
+```
+fctype=weather.gc.ca
+forecast=https://www.weather.gc.ca/city/pages/bc-74_metric_e.html
+```
+
 ## Webcam URL
 
 The webcam= line is optional, and is the url to a still jpeg image or motion jpeg file, that is then displayed in the app under the webcam tab. To save on mobile data, only one image per update period is downloaded, the app will download images regardless, be aware that this can chew up a lot of mobile data depending on your update settings.
