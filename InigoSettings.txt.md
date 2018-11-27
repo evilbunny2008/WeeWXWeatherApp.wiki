@@ -10,7 +10,8 @@
    - [YR.no Forecasts](#yrno-forecasts)
    - [Australian Bureau of Meteorology](#australian-bureau-of-meteorology-forecasts)
    - [World Meteorology Organisation Forecasts](#world-meteorology-organisation-forecasts)
-   - [Weather.gov Forecasts]()
+   - [Weather.gov Forecasts](#weathergov-forecasts)
+   - [Weather.gc.ca Forecasts](#weathergcca-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
