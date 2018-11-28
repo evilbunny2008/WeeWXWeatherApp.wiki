@@ -12,6 +12,7 @@
    - [World Meteorology Organisation Forecasts](#world-meteorology-organisation-forecasts)
    - [Weather.gov Forecasts](#weathergov-forecasts)
    - [Weather.gc.ca Forecasts](#weathergcca-forecasts)
+   - [MetOffice.gov.uk Forecasts](#metofficegovuk-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -126,6 +127,14 @@ forecast=https://forecast.weather.gov/MapClick.php?lon=-73.96&lat=40.79
 ```
 fctype=weather.gc.ca
 forecast=https://www.weather.gc.ca/city/pages/bc-74_metric_e.html
+```
+
+### MetOffice.gov.uk Forecasts
+The [Met Office](https://www.metoffice.gov.uk) produces forecasts for the UK and you can get these forecasts in the app by going to [beta.metoffice.gov.uk](https://beta.metoffice.gov.uk) and click on the magnifying-glass icon, then search for your town or city. Once you have the location copy and paste the url into the settings file. For example, to have forecasts for London, England, you would use the following:
+
+```
+fctype=metoffice.gov.uk
+forecast=https://beta.metoffice.gov.uk/weather/forecast/gcpvn15h9
 ```
 
 ## Webcam URL
