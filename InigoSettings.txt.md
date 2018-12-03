@@ -138,6 +138,13 @@ fctype=weather.gc.ca
 forecast=https://www.weather.gc.ca/city/pages/bc-74_metric_e.html
 ```
 
+If you would like the forecast for Montreal in french you can do the following:
+
+```
+fctype=weather.gc.ca-fr
+forecast=https://meteo.gc.ca/city/pages/qc-147_metric_f.html
+```
+
 ### MetOffice.gov.uk Forecasts
 The [Met Office](https://www.metoffice.gov.uk) produces forecasts for the UK and you can get these forecasts in the app by going to [beta.metoffice.gov.uk](https://beta.metoffice.gov.uk) and click on the magnifying-glass icon, then search for your town or city. Once you have the location copy and paste the url into the settings file. For example, to have forecasts for London, England, you would use the following:
 
