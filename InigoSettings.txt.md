@@ -13,6 +13,7 @@
    - [Weather.gov Forecasts](#weathergov-forecasts)
    - [Weather.gc.ca Forecasts](#weathergcca-forecasts)
    - [MetOffice.gov.uk Forecasts](#metofficegovuk-forecasts)
+   - [AEMET.es Forecasts](#aemet-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -151,6 +152,14 @@ The [Met Office](https://www.metoffice.gov.uk) produces forecasts for the UK and
 ```
 fctype=metoffice.gov.uk
 forecast=https://beta.metoffice.gov.uk/weather/forecast/gcpvn15h9
+```
+
+### AEMET Forecasts
+[La Agencia Estatal de Meteorología (AEMET)](http://www.aemet.es) provides forecasts for Spain and you can now use these forecasts in the app. Firstly [find your location](http://www.aemet.es/es/eltiempo/prediccion/municipios) and then copy the XML link on the right side at the top of the forecasts, ignore the RSS icon. For example if you wanted the forecast for Madrid you would add the following to your settings file:
+
+```
+fctype=aemet.es
+forecast=http://www.aemet.es/xml/municipios/localidad_28079.xml
 ```
 
 ## Webcam URL
