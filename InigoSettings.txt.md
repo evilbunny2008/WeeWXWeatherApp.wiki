@@ -14,6 +14,7 @@
    - [Weather.gc.ca Forecasts](#weathergcca-forecasts)
    - [MetOffice.gov.uk Forecasts](#metofficegovuk-forecasts)
    - [AEMET.es Forecasts](#aemetes-forecasts)
+   - [DWD.de Forecasts](#dwdde-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -155,11 +156,19 @@ forecast=https://beta.metoffice.gov.uk/weather/forecast/gcpvn15h9
 ```
 
 ### AEMET.es Forecasts
-[La Agencia Estatal de Meteorología (AEMET)](http://www.aemet.es) provides forecasts for Spain and you can now use these forecasts in the app. Firstly [find your location](http://www.aemet.es/es/eltiempo/prediccion/municipios) and then copy the XML link on the right side at the top of the forecasts, ignore the RSS icon. For example if you wanted the forecast for Madrid you would add the following to your settings file:
+[La Agencia Estatal de Meteorología (AEMET)](https://www.aemet.es) provides forecasts for Spain and you can now use these forecasts in the app. Firstly [find your location](https://www.aemet.es/es/eltiempo/prediccion/municipios) and then copy the XML link on the right side at the top of the forecasts, ignore the RSS icon. For example if you wanted the forecast for Madrid you would add the following to your settings file:
 
 ```
 fctype=aemet.es
-forecast=http://www.aemet.es/xml/municipios/localidad_28079.xml
+forecast=https://www.aemet.es/xml/municipios/localidad_28079.xml
+```
+
+### DWD.de Forecasts
+[Deutscher Wetterdienst (DWD)](https://www.dwd.de) provides forecasts for Germany and you can now use these forecasts in the app. Firstly [find your location](https://www.dwd.de/DE/wetter/wetterundklima_vorort/_node.html) and then copy the URL from the address bar. For example if you wanted the forecast for Berlin you would add the following to your settings file:
+
+```
+fctype=dwd.de
+forecast=https://www.dwd.de/DE/wetter/wetterundklima_vorort/berlin-brandenburg/berlin_tempelhof/_node.html
 ```
 
 ## Webcam URL
