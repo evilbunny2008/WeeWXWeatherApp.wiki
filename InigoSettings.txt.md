@@ -15,6 +15,7 @@
    - [MetOffice.gov.uk Forecasts](#metofficegovuk-forecasts)
    - [AEMET.es Forecasts](#aemetes-forecasts)
    - [DWD.de Forecasts](#dwdde-forecasts)
+   - [MetService.com Forecasts](#metservicecom)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
