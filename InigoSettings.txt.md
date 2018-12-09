@@ -22,10 +22,10 @@
 
 # Overview
 
-To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [inigo-settings.txt](https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.0/inigo-settings.txt) file, which you can save to your website in the weeWX website directory, this is usually saved as /var/www/weewx/inigo-settings.txt.
+To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [inigo-settings.txt](https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.7.1/inigo-settings.txt) file, which you can save to your website in the weeWX website directory, this is usually saved as /var/www/weewx/inigo-settings.txt.
 
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.4.0/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.7.1/inigo-settings.txt
 ```
 
 In the weeWX Weather App you are now able to use basic http auth as part of the URL entered into the app, eg https://&lt;username:password@example&gt;.com/weewx/inigo-settings.txt
