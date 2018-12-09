@@ -162,6 +162,6 @@ Thanks to Gary for creating the since.py file.
 
 Weather Icons from [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
 
-This app gets forecasts from [Yahoo! Weather](https://www.yahoo.com/?ilc=401) and [WeatherZone](http://www.weatherzone.com.au)
+Forecast credits are available on the [InigoSettings wiki page](InigoSettings.txt#forecast-setting).
 
 This app is by [OdiousApps](https://odiousapps.com).
