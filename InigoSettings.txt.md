@@ -196,7 +196,7 @@ forecast=http://www.meteofrance.com/previsions-meteo-france/paris-01e-arrondisse
 ```
 
 ### SMN.gob.ar Forecasts
-[Servicio Meteorológico Nacional](https://smb.gob.ar) produces forecasts for Argentina and it's territories and you can now use those forecasts in the app. You need to get the URL of the location you want a forecast, to do this you go to their website and then zoom in on the map to the nearest forecast location. Then click on the button on the right pane labelled "ver mas detalles", right click on the button and right click and copy the URL and then put the URL into the settings file. For example to get the forecast for Buenos Aires, you would put the following into the settings file.
+[Servicio Meteorológico Nacional](https://smb.gob.ar) produces forecasts for Argentina and it's territories and you can now use those forecasts in the app. You need to get the URL of the location you want a forecast, to do this you go to [the website](https://smb.gob.ar) and then zoom in on the map to the nearest forecast location. Then right click on the "ver mas detalles" button and copy the URL and then put the URL into the settings file. For example to get the forecast for Buenos Aires, you would put the following into the settings file.
 
 ```
 fctype=smn.gob.ar
