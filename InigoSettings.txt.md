@@ -126,6 +126,13 @@ fctype=wmo.int
 forecast=300
 ```
 
+The WMO publishes forecasts in 12 languages, [go here](http://worldweather.wmo.int/en/dataguide.html) and at the top right of screen you can select your language and then get the URL to the forecast. Then you can plug the URL into the settings file. For example, to get the forecast for Moscow, Russia you would add the following to your settings file:
+
+```
+fctype=wmo.int
+forecast=https://worldweather.wmo.int/ru/json/206_ru.xml 
+```
+
 ### Weather.gov Forecasts
 [NOAA](https://www.noaa.gov) produces forecasts for the US and it's territories, to get these forecasts in the app simply go to [weather.gov](https://www.weather.gov) and search for your town or city. Simple point and click on the map or use the search box at the top-left of the page. Once you have your area showing take the URL in the URL bar and paste it into the settings file. For example, to use Central Park, NYC, NY, you would use the following:
 
