@@ -17,6 +17,7 @@
    - [DWD.de Forecasts](#dwdde-forecasts)
    - [MetService.com Forecasts](#metservicecom)
    - [MeteoFrance.com Forecasts](#meteofrancecom-forecasts)
+   - [SMN.gob.ar Forecasts](#smngobar-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -192,6 +193,14 @@ forecast=auckland-central
 ```
 fctype=meteofrance.com
 forecast=http://www.meteofrance.com/previsions-meteo-france/paris-01e-arrondissement/75001
+```
+
+### SMN.gob.ar Forecasts
+[Servicio Meteorológico Nacional](https://smb.gob.ar) produces forecasts for Argentina and it's territories and you can now use those forecasts in the app. You need to get the URL of the location you want a forecast, to do this you go to their website and then zoom in on the map to the nearest forecast location. Then click on the button on the right pane labelled "ver mas detalles", right click on the button and right click and copy the URL and then put the URL into the settings file. For example to get the forecast for Buenos Aires, you would put the following into the settings file.
+
+```
+fctype=smn.gob.ar
+forecast=https://www.smn.gob.ar/pron%C3%B3stico-extendido/?loc=4864
 ```
 
 # Webcam URL
