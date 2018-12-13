@@ -111,7 +111,7 @@ forecast=IDN11060,Sydney
 
 WARNING: the XML files the BoM produces are quite large (~650kB for NSW) as they have all places in each state listed.
 
-To keep the amount of mobile data consumed down there is an alternative method you can use, this averages about 7kB instead.
+To keep the amount of mobile data consumed down there is an alternative method that you can use.
 
 To use this method firstly [find your town or city](http://www.bom.gov.au/places/), then grab the URL and paste it into the settings file. For example to get the forecast for Sydney, NSW, Australia you would use the following settings:
 
@@ -119,6 +119,8 @@ To use this method firstly [find your town or city](http://www.bom.gov.au/places
 fctype=bom2          
 forecast=http://www.bom.gov.au/places/nsw/sydney/
 ```
+
+Note: While most, if not all, places are listed, only towns in the above files have summary text forecasts.
 
 ### World Meteorology Organisation Forecasts
 The [WMO](https://worldweather.wmo.int/en/home.html) collates data from the various governments around the world and publishes these on their website. To use WMO's forecasts you first need to get the city ID number from the [WMO's website](https://worldweather.wmo.int/en/json/full_city_list.txt). Once you have the city ID you can put that in your settings file.
