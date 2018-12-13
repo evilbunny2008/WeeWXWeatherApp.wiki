@@ -18,6 +18,7 @@
    - [MetService.com Forecasts](#metservicecom)
    - [MeteoFrance.com Forecasts](#meteofrancecom-forecasts)
    - [SMN.gob.ar Forecasts](#smngobar-forecasts)
+   - [DarkSky.net Forecasts](#darkskynet-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -201,6 +202,16 @@ forecast=http://www.meteofrance.com/previsions-meteo-france/paris-01e-arrondisse
 ```
 fctype=smn.gob.ar
 forecast=https://www.smn.gob.ar/pron%C3%B3stico-extendido/?loc=4864
+```
+
+### DarkSky.net Forecasts
+[Dark Sky](https://darksky.net) produce hyper-local forecasts, so to use this provider you need to get the latitude and longitude of your location, which should be easy to get if you already added this information to your weeWX config.
+
+You will also need a [Dark Sky API key](https://darksky.net/dev/register), which is free. Once you have signed up and confirmed your email address, login to your account and copy and paste then example URL displayed on the console page into your settings file and update the co-ordinates. For example, to get the forecast for Sydney NSW Australia, you would put the following into your settings file:
+
+```
+fctype=darksky.net
+forecast=https://api.darksky.net/forecast/<dark sky api key>/-33.87,151.21
 ```
 
 # Webcam URL
