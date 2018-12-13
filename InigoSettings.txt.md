@@ -205,7 +205,7 @@ forecast=https://www.smn.gob.ar/pron%C3%B3stico-extendido/?loc=4864
 ```
 
 ### DarkSky.net Forecasts
-[Dark Sky](https://darksky.net) produce hyper-local forecasts, so to use this provider you need to get the latitude and longitude of your location, which should be easy to get if you already added this information to your weeWX config.
+[Dark Sky](https://darksky.net) produce hyper-local forecasts, so to use this provider you need to get the latitude and longitude of your location, which should be easy to get if you already added this information to your weeWX config. Hyper-local forecasts aren't just for the nearest weather station, and can be generated for virtually any location on the planet.
 
 You will also need a [Dark Sky API key](https://darksky.net/dev/register), which is free. Once you have signed up and confirmed your email address, login to your account and copy and paste then example URL displayed on the console page into your settings file and update the co-ordinates. For example, to get the forecast for Sydney NSW Australia, you would put the following into your settings file:
 
