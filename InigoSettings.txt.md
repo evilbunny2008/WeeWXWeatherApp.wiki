@@ -19,6 +19,7 @@
    - [MeteoFrance.com Forecasts](#meteofrancecom-forecasts)
    - [SMN.gob.ar Forecasts](#smngobar-forecasts)
    - [DarkSky.net Forecasts](#darkskynet-forecasts)
+   - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -213,7 +214,15 @@ You will also need a [Dark Sky API key](https://darksky.net/dev/register), which
 
 ```
 fctype=darksky.net
-forecast=https://api.darksky.net/forecast/<dark sky api key>/-33.87,151.21
+forecast=https://api.darksky.net/forecast/<api key>/-33.87,151.21
+```
+
+### OpenWeatherMap.org Forecasts
+[OpenWeatherMap](https://openweathermap.org) provides world wide forecasts and these can be used in the app. To do this you firstly need to sign up and get an [API key](https://home.openweathermap.org/users/sign_up). Once you have the key you can then build the url needed to get forecasts. For example the URL for Sydney, Australia you would use the following URL:
+
+```
+fctype=openweathermap.org
+forecast=https://api.openweathermap.org/data/2.5/forecast/daily?lat=-33.87&lon=151.21&appid=<api key>
 ```
 
 # Webcam URL
