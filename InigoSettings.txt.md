@@ -20,6 +20,7 @@
    - [SMN.gob.ar Forecasts](#smngobar-forecasts)
    - [DarkSky.net Forecasts](#darkskynet-forecasts)
    - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
+   - [APIXU.com Forecasts](#apixucom-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -218,11 +219,19 @@ forecast=https://api.darksky.net/forecast/<api key>/-33.87,151.21
 ```
 
 ### OpenWeatherMap.org Forecasts
-[OpenWeatherMap](https://openweathermap.org) provides world wide forecasts and these can be used in the app. To do this you firstly need to sign up and get an [API key](https://home.openweathermap.org/users/sign_up). Once you have the key you can then build the url needed to get forecasts. For example the URL for Sydney, Australia you would use the following URL:
+[OpenWeatherMap](https://openweathermap.org) provides world wide forecasts and these can be used in the app. To do this you firstly need to [sign up and get an API key](https://home.openweathermap.org/users/sign_up). Once you have the key you can then build the URL needed to get forecasts. For example, the URL for Sydney, Australia you would use the following URL:
 
 ```
 fctype=openweathermap.org
 forecast=https://api.openweathermap.org/data/2.5/forecast/daily?lat=-33.87&lon=151.21&appid=<api key>
+```
+
+###APIXU.com Forecasts
+[APIXU.com](https://www.apixu.com) provides world wide forecasts which you can use in the app. To use their forecasts you firstly need to [signup for an API key](https://www.apixu.com/signup.aspx) and once you have this you can build the URL needed to get forecasts. For example, the URL for Sydney, Australia you would use the following URL:
+
+```
+fctype=apixu.com
+forecast=https://api.apixu.com/v1/forecast.json?key=<API key>&q=-33.87,151.21
 ```
 
 # Webcam URL
