@@ -226,7 +226,7 @@ fctype=openweathermap.org
 forecast=https://api.openweathermap.org/data/2.5/forecast/daily?lat=-33.87&lon=151.21&appid=<api key>
 ```
 
-###APIXU.com Forecasts
+### APIXU.com Forecasts
 [APIXU.com](https://www.apixu.com) provides world wide forecasts which you can use in the app. To use their forecasts you firstly need to [signup for an API key](https://www.apixu.com/signup.aspx) and once you have this you can build the URL needed to get forecasts. For example, the URL for Sydney, Australia you would use the following URL:
 
 ```
