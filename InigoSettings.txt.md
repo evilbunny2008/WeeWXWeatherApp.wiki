@@ -91,6 +91,13 @@ fctype=yr.no
 forecast=https://www.yr.no/place/Australia/New_South_Wales/Sydney/forecast.xml
 ```
 
+or for Oslo you would do:
+
+```
+fctype=yr.no
+forecast=https://www.yr.no/stad/Noreg/Oslo/Oslo/Oslo/varsel.xml
+```
+
 ### Australian Bureau of Meteorology Forecasts
 The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use BoM's forecasts you first need to get the state file ID number from the table below. 
 
