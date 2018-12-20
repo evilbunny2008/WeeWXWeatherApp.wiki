@@ -156,11 +156,13 @@ Source code is made available under the GPLv3 license, in the hope the code migh
 
 ## Credits
 
+[Inigo Owen Jones](https://en.wikipedia.org/wiki/Inigo_Owen_Jones) was a meteorologist and farmer in Queensland, Australia.
+
 Big thanks to the [weeWX project](http://weewx.com), as this app wouldn't be possible otherwise.
 
 Thanks to Gary for creating the since.py file.
 
-Weather Icons from [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
+Weather Icons from [WeatherIcons.io](https://erikflowers.github.io/weather-icons/) and [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
 
 Forecast credits are available on the [InigoSettings wiki page](InigoSettings.txt#forecast-setting).
 
