@@ -198,8 +198,10 @@ forecast=https://www.dwd.de/DE/wetter/wetterundklima_vorort/berlin-brandenburg/b
 ### MetService.com
 The [MetService](https://www.metservice.com) provides forecasts for New Zealand and those forecasts can be now used in the app. To do this you need to find the nearest town or city to your location that forecasts are produced, mouse over the "Towns and Cities" menu and click on a town or city. Then when the page comes up take the last part of the URL and stick it in your settings file. For example, getting the forecast for Auckland you would put in the following:
 
+```
 fctype=metservice.com
 forecast=auckland-central
+```
 
 ### MeteoFrance.com Forecasts
 [Meteo France](https://www.meteofrance.com) provides forecasts for France and it's territories and those forecasts can now be used within the app. To get these forecasts simply [go the their website](https://www.meteofrance.com/previsions-meteo-france/metropole) and point and click to find the nearest town or city to your location. For example, to see forecasts for Paris, you would put the following into your settings file:
