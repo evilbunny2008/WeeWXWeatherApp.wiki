@@ -154,6 +154,8 @@ fctype=weather.gov
 forecast=https://forecast.weather.gov/MapClick.php?lon=-73.96&lat=40.79
 ```
 
+NOTE: Due to the complexity of forecast icons it isn't possible to use glyphs, so you must use the icon pack, the app will prompt you to enable icons when you have this forecast selected.
+
 ### Weather.gc.ca Forecasts
 [Environment Canada](https://www.weather.gc.ca) produces forecasts for Canada and you can get these forecasts in the app by going to [weather.gc.ca](https://www.weather.gc.ca/canada_e.html) and searching for your town or city. Once you have the location copy and paste the url into the settings file. For example, to have forecasts for Vancouver, BC, you would use the following:
 
