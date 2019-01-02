@@ -21,6 +21,7 @@
    - [DarkSky.net Forecasts](#darkskynet-forecasts)
    - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
    - [APIXU.com Forecasts](#apixucom-forecasts)
+   - [MET.ie Forecasts](#metie-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -243,6 +244,14 @@ forecast=https://api.openweathermap.org/data/2.5/forecast/daily?lat=-33.87&lon=1
 ```
 fctype=apixu.com
 forecast=https://api.apixu.com/v1/forecast.json?key=<API key>&q=-33.87,151.21
+```
+
+### MET.ie Forecasts
+[Met Éireann](https://www.met.ie) provides forecasts Ireland. To use these forecasts in the app you only need to get the latitude and longitude of your station and paste them into your settings file. To get the forecast for Dublin, you would use the following:
+
+```
+fctype=met.ie
+forecast=52.25,-7.09
 ```
 
 # Webcam URL
