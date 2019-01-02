@@ -247,7 +247,7 @@ forecast=https://api.apixu.com/v1/forecast.json?key=<API key>&q=-33.87,151.21
 ```
 
 ### MET.ie Forecasts
-[Met Éireann](https://www.met.ie) provides forecasts Ireland. To use these forecasts in the app you only need to get the latitude and longitude of your station and paste them into your settings file. To get the forecast for Dublin, you would use the following:
+[Met Éireann](https://www.met.ie) provides forecasts for all of Ireland. To use these forecasts in the app you only need to get the latitude and longitude of your station and paste them into your settings file. To get the forecast for Dublin, you would use the following:
 
 ```
 fctype=met.ie
