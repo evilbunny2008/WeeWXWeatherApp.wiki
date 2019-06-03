@@ -62,7 +62,7 @@ radar=http://www.bom.gov.au/radar/IDR713.gif
 The forecast= line is optional, and is used to get forecasts inside the app.
 
 ### Yahoo Forecasts
-To use Yahoo Forecasts you need to specify a UR to the forecasted location. That information is then used to get forecasts from the [Yahoo! Weather](https://www.yahoo.com/news/weather/). Once on the site click the change location button and enter the location and once that comes up copy and paste the url into the settings file. If you want the forecast for Sydney, Australia use the following config:
+To use Yahoo Forecasts you need to specify a URL to the forecasted location. That information is then used to get forecasts from the [Yahoo! Weather](https://www.yahoo.com/news/weather/). Once on the site click the change location button and enter the location and once that comes up copy and paste the url into the settings file. If you want the forecast for Sydney, Australia use the following config:
 
 ```
 fctype=yahoo
