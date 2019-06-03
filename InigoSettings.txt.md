@@ -17,7 +17,6 @@
    - [DWD.de Forecasts](#dwdde-forecasts)
    - [MetService.com Forecasts](#metservicecom)
    - [MeteoFrance.com Forecasts](#meteofrancecom-forecasts)
-   - [SMN.gob.ar Forecasts](#smngobar-forecasts)
    - [DarkSky.net Forecasts](#darkskynet-forecasts)
    - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
    - [APIXU.com Forecasts](#apixucom-forecasts)
@@ -63,11 +62,11 @@ radar=http://www.bom.gov.au/radar/IDR713.gif
 The forecast= line is optional, and is used to get forecasts inside the app.
 
 ### Yahoo Forecasts
-To use Yahoo Forecasts you need to specify a town/suburb name, state/province name and country. That information is then used to get forecasts from the [Yahoo! Weather API](https://www.yahoo.com/news/weather/).
+To use Yahoo Forecasts you need to specify a UR to the forecasted location. That information is then used to get forecasts from the [Yahoo! Weather](https://www.yahoo.com/news/weather/). Once on the site click the change location button and enter the location and once that comes up copy and paste the url into the settings file. If you want the forecast for Sydney, Australia use the following config:
 
 ```
-fctype=Yahoo
-forecast=Sydney, NSW, AU
+fctype=yahoo
+forecast=https://www.yahoo.com/news/weather/australia/sydney/sydney-23388205
 ```
 
 ### Weatherzone Forecasts
@@ -210,14 +209,6 @@ forecast=auckland-central
 ```
 fctype=meteofrance.com
 forecast=http://www.meteofrance.com/previsions-meteo-france/paris-01e-arrondissement/75001
-```
-
-### SMN.gob.ar Forecasts
-[Servicio Meteorológico Nacional](https://smb.gob.ar) produces forecasts for Argentina and it's territories and you can now use those forecasts in the app. You need to get the URL of the location you want a forecast, to do this you go to [the website](https://smb.gob.ar) and then zoom in on the map and click the forecast icon and then right click on the "ver mas detalles" button and copy the URL and then put the URL into the settings file. For example to get the forecast for Buenos Aires, you would put the following into the settings file.
-
-```
-fctype=smn.gob.ar
-forecast=https://www.smn.gob.ar/pron%C3%B3stico-extendido/?loc=4864
 ```
 
 ### DarkSky.net Forecasts
