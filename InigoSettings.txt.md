@@ -31,7 +31,7 @@ To let the app know from where to download information we use a meta configurati
 **NOTE: If you make changes to the inigo-settings.txt file you need to go into settings on the app and re-save changes this is because the app caches settings.**
 
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.7.1/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.8.25/inigo-settings.txt
 ```
 
 In the weeWX Weather App you are now able to use basic http auth as part of the URL entered into the app, eg https://&lt;username:password@example&gt;.com/weewx/inigo-settings.txt
