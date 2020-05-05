@@ -87,9 +87,13 @@ On first boot the app will prompt you for the URL to your inigo-settings.txt fil
 
 Before you can use the app, you need to prepare weeWX with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWX, you can find more details on the [weeWX website](http://weewx.com/downloads/).
 
-### weeWX 3.9 and above
+### weeWX 3.9.x
 
-Starting in 3.9.0 a default unit option was introduced in weeWX. Please visit the upgrading to 3.9 section of [weeWX documentation](http://weewx.com/docs/upgrading.htm#Skin_defaults) for more details.
+Starting in 3.9.x a default unit option was introduced in weeWX. Please visit the upgrading to 3.9 section of [weeWX documentation](http://weewx.com/docs/upgrading.htm#Skin_defaults) for more details.
+
+### weeWX 4.0
+
+I've been testing weeWX 4.0 using python 3 and haven't needed any changes to keep the Inigo skin working.
 
 ### Almanac (optional)
 
