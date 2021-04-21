@@ -22,6 +22,7 @@
    - [APIXU.com Forecasts](#apixucom-forecasts)
    - [MET.ie Forecasts](#metie-forecasts)
    - [IlMeteo Forecasts](#ilmeteo-forecasts)
+   - [TempoItalia Forecasts](#tempoitalia-forecasts)
  - [Webcam URL](#webcam-url)
  - [Custom URL](#custom-url)
 
@@ -259,6 +260,14 @@ forecast=52.25,-7.09
 ```
 fctype=ilmeteo.it
 forecast=https://www.ilmeteo.it/meteo/Civitavecchia
+```
+
+### TempoItalia Forecasts
+[TempoItalia](https://www.TempoItalia.it) provides forecasts for all of Italy. To use these forecasts in the app you only need to get the url of your location and paste them into your settings file. To get the forecast for Civitavecchia, Italy, you would use the following:
+
+```
+fctype=tempoitalia.it
+forecast=https://www.tempoitalia.it/meteo/civitavecchia
 ```
 
 # Webcam URL
