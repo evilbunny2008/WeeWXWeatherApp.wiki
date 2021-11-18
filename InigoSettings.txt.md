@@ -8,6 +8,7 @@
    - [Yahoo! Forecasts](#yahoo-forecasts)
    - [Weatherzone Forecasts](#weatherzone-forecasts)
    - [YR.no Forecasts](#yrno-forecasts)
+   - [Met.NO Forecasts](#metno-forecasts)
    - [Australian Bureau of Meteorology](#australian-bureau-of-meteorology-forecasts)
    - [World Meteorology Organisation Forecasts](#world-meteorology-organisation-forecasts)
    - [Weather.gov Forecasts](#weathergov-forecasts)
@@ -84,6 +85,9 @@ forecast=624
 ```
 
 ### YR.no Forecasts
+
+#### **YR.no forecasts are being phased out and will no longer work from Feburary 2022. Use Met.NO forecasts instead.**
+ 
 You can now use forecasts from [YR.no](https://www.yr.no/?spr=eng) in the app, but you need to specify the full URL to the forecast.xml file. The app is able to cope with non-english forecast xml.
 
 To find this file simply go to the yr.no website, then search for a place and then scroll down to and click on "Free Weather Data". From there you need to scroll down the page to "XML Forecast". Once there copy the URL of the forecast.xml link.
@@ -100,6 +104,17 @@ or for Oslo you would do:
 ```
 fctype=yr.no
 forecast=https://www.yr.no/stad/Noreg/Oslo/Oslo/Oslo/varsel.xml
+```
+
+### Met.NO Forecasts
+
+YR.no forecasts are being replaced with Met.NO forecasts, and people should shift as soon as possible.
+
+Met.NO offer world wide forecasts and can be used in the app by giving your latitude, longitude and altitude (in metres), the following example is for Sydney's Airport in Australia:
+
+```
+fctype=met.no
+forecast=https://api.met.no/weatherapi/locationforecast/2.0/compact?altitude=10&lat=-33.9401&lon=151.1759
 ```
 
 ### Australian Bureau of Meteorology Forecasts
