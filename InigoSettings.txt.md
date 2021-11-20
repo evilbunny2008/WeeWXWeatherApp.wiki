@@ -118,30 +118,7 @@ forecast=https://api.met.no/weatherapi/locationforecast/2.0/compact?altitude=10&
 ```
 
 ### Australian Bureau of Meteorology Forecasts
-The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use BoM's forecasts you first need to get the state file ID number from the table below. 
-
-|State        |File ID |
-|-------------|--------|
-|NSW &amp; ACT|IDN11060|
-|NT           |IDD10207|
-|QLD          |IDQ11295|
-|SA           |IDS10044|
-|Tas          |IDT16710|
-|Vic          |IDV10753|
-|WA           |IDW14199|
-
-Then put that ID number and the nearest town or suburb name into the settings file separated by a comma as follows:
-
-```
-fctype=bom.gov.au
-forecast=IDN11060,Sydney
-```
-
-WARNING: the XML files the BoM produces are quite large (~650kB for NSW) as they have all places in each state listed.
-
-To keep the amount of mobile data consumed down there is an alternative method that you can use.
-
-To use this method firstly [find your town or city](http://www.bom.gov.au/places/), then grab the URL and paste it into the settings file. For example to get the forecast for Sydney, NSW, Australia you would use the following settings:
+The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use this method firstly [find your town or city](http://www.bom.gov.au/places/), then grab the URL and paste it into the settings file. For example to get the forecast for Sydney, NSW, Australia you would use the following settings:
 
 ```
 fctype=bom2          
