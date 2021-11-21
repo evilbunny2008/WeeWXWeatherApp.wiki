@@ -17,7 +17,6 @@
    - [AEMET.es Forecasts](#aemetes-forecasts)
    - [DWD.de Forecasts](#dwdde-forecasts)
    - [MetService.com Forecasts](#metservicecom)
-   - [MeteoFrance.com Forecasts](#meteofrancecom-forecasts)
    - [DarkSky.net Forecasts](#darkskynet-forecasts)
    - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
    - [APIXU.com Forecasts](#apixucom-forecasts)
@@ -197,14 +196,6 @@ The [MetService](https://www.metservice.com) provides forecasts for New Zealand 
 ```
 fctype=metservice.com
 forecast=auckland-central
-```
-
-### MeteoFrance.com Forecasts
-[Meteo France](https://www.meteofrance.com) provides forecasts for France and it's territories and those forecasts can now be used within the app. To get these forecasts simply [go the their website](https://www.meteofrance.com/previsions-meteo-france/metropole) and point and click to find the nearest town or city to your location. For example, to see forecasts for Paris, you would put the following into your settings file:
-
-```
-fctype=meteofrance.com
-forecast=http://www.meteofrance.com/previsions-meteo-france/paris-01e-arrondissement/75001
 ```
 
 ### DarkSky.net Forecasts
