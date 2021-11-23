@@ -125,6 +125,19 @@ forecast=http://www.bom.gov.au/places/nsw/sydney/
 
 Note: While most, if not all, places are listed, only towns in the above files have summary text forecasts.
 
+BoM introduced a JSON based webpage about 6 months ago that offers an alternative forecast option, to utilise this forecast in the app you need to get the place code from [BoM WEather Website](https://weather.bom.gov.au/) for example for Mascot in Sydney NSW you would get the following url:
+
+```
+https://weather.bom.gov.au/location/r3gwbqz-mascot
+```
+
+You need to grab the 7 letter/number code from the URL before mascot and you can then add it to your settings file:
+
+```
+fctype=bom3
+forecast=r3gwbqz
+```
+
 ### World Meteorology Organisation Forecasts
 The [WMO](https://worldweather.wmo.int/en/home.html) collates data from the various governments around the world and publishes these on their website. To use WMO's forecasts you first need to get the city ID number from the [WMO's website](https://worldweather.wmo.int/en/json/full_city_list.txt). Once you have the city ID you can put that in your settings file.
 
