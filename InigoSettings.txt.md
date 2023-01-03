@@ -17,7 +17,6 @@
    - [AEMET.es Forecasts](#aemetes-forecasts)
    - [DWD.de Forecasts](#dwdde-forecasts)
    - [MetService.com Forecasts](#metservicecom)
-   - [DarkSky.net Forecasts](#darkskynet-forecasts)
    - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
    - [MET.ie Forecasts](#metie-forecasts)
    - [IlMeteo Forecasts](#ilmeteo-forecasts)
@@ -27,12 +26,12 @@
 
 # Overview
 
-To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [inigo-settings.txt](https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.7.1/inigo-settings.txt) file, which you can save to your website in the weeWX website directory, this is usually saved as /var/www/weewx/inigo-settings.txt.
+To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [inigo-settings.txt](https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-settings.txt) file, which you can save to your website in the weeWX website directory, this is usually saved as /var/www/weewx/inigo-settings.txt.
 
 **NOTE: If you make changes to the inigo-settings.txt file you need to go into settings on the app and re-save changes this is because the app caches settings.**
 
 ```
-wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/0.8.25/inigo-settings.txt
+wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-settings.txt
 ```
 
 In the weeWX Weather App you are now able to use basic http auth as part of the URL entered into the app, eg https://&lt;username:password@example&gt;.com/weewx/inigo-settings.txt
@@ -208,21 +207,6 @@ The [MetService](https://www.metservice.com) provides forecasts for New Zealand 
 ```
 fctype=metservice.com
 forecast=auckland-central
-```
-
-### DarkSky.net Forecasts
-
-
-**Darksky has been bought out by Apple and they no longer accept new signups, existing keys will continue to work until next year, it would be wise to move away from them**
-
-
-[Dark Sky](https://darksky.net) produce hyper-local forecasts, so to use this provider you need to get the latitude and longitude of your location, which should be easy to get if you already added this information to your weeWX config. Hyper-local forecasts aren't just for the nearest weather station, and can be generated for virtually any location on the planet.
-
-You will also need a [Dark Sky API key](https://darksky.net/dev/register), which is free. Once you have signed up and confirmed your email address, login to your account and copy and paste then example URL displayed on the console page into your settings file and update the co-ordinates. For example, to get the forecast for Sydney NSW Australia, you would put the following into your settings file:
-
-```
-fctype=darksky.net
-forecast=https://api.darksky.net/forecast/<api key>/-33.87,151.21
 ```
 
 ### OpenWeatherMap.org Forecasts
