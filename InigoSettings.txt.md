@@ -124,7 +124,7 @@ forecast=http://www.bom.gov.au/places/nsw/sydney/
 
 Note: While most, if not all, places are listed, only towns in the above files have summary text forecasts.
 
-BoM introduced a JSON based webpage about 6 months ago that offers an alternative forecast option, to utilise this forecast in the app you need to get the place code from [BoM WEather Website](https://weather.bom.gov.au/) for example for Mascot in Sydney NSW you would get the following url:
+BoM introduced a JSON based webpage about 6 months ago that offers an alternative forecast option, to utilise this forecast in the app you need to get the place code from [BoM Weather Website](https://weather.bom.gov.au/) for example for Mascot in Sydney NSW you would get the following url:
 
 ```
 https://weather.bom.gov.au/location/r3gwbqz-mascot
