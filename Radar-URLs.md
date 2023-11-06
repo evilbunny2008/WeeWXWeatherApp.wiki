@@ -1,13 +1,19 @@
 # Radar URLs
 
+  - [Windy.com](#windycom)
   - [Bureau of Meteorology - Australia](#bureau-of-meteorology---australia)
   - [NiederschlagsRadar - Germany](#niederschlagsradar---germany)
   - [Meteo60 - France](#meteo60---france)
   - [Meteox.com - Europe](#meteoxcom---europe)
-  - [Windy.com](#windycom)
   - [RainViewer.com](#rainviewercom)
 
 Below is a list of radar images that have been tested in the app.
+
+## [Windy.com](https://windy.com)
+
+<img src='https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/windy.com.png'>
+
+ * https://embed.windy.com/embed2.html?lat=-34&lon=151&zoom=11&level=surface&overlay=radar&menu=&message=true&marker=&calendar=&pressure=true&type=map&location=coordinates&detail=&detailLat=-34&detailLon=150&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1
 
 ## [Bureau of Meteorology - Australia](http://www.bom.gov.au)
 
@@ -34,12 +40,6 @@ All of BoM's radar data is available on Weather Underground, and they can produc
 <img width='300px' src='http://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur'>
 
 * http://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur
-
-## [Windy.com](https://windy.com)
-
-<img src='https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/windy.com.png'>
-
- * https://embed.windy.com/embed2.html?lat=-34&lon=151&zoom=11&level=surface&overlay=radar&menu=&message=true&marker=&calendar=&pressure=true&type=map&location=coordinates&detail=&detailLat=-34&detailLon=150&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1
 
 ## [RainViewer.com](https://www.rainviewer.com)
 
