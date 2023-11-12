@@ -45,8 +45,8 @@ wee_extension --install inigo-metric.tar.gz
 
 If you would like to see moon rise/set in the app, you just need to install pyephem.
 ```
-sudo apt-get -y install python-dev python-pip
-sudo pip install pyephem
+sudo apt-get -y install python3-dev python3-pip
+sudo pip3 install pyephem
 ```
 
 ### Step 3, Restarting weeWX
@@ -81,6 +81,8 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
 On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually http://&lt;example&gt;.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
+
+Once saved the settings are cached by the app. If you need to tell the app to re-download the settings, you swipe from the left side of any screen to open the settings pane.
 
 ## Expanded Installation Instructions
 
