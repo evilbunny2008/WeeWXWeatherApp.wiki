@@ -102,8 +102,8 @@ I've been testing weeWX 4.0 using python 3 and haven't needed any changes to kee
 
 There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, for more details on this check out [this link](https://pypi.python.org/pypi/ephem/). To get this add-on simply run the following command to enable it.
 ```
-sudo apt-get -y install python-dev python-pip
-sudo pip install pyephem
+sudo apt-get -y install python3-dev python3-pip
+sudo pip3 install pyephem
 ```
 
 ### Installing the Inigo data extension
@@ -113,12 +113,12 @@ Firstly you need to install the Inigo data extension, this will automatically cr
 For imperial
 ```
 wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
-wee_extension --install inigo-imperial.tar.gz
+sudo wee_extension --install inigo-imperial.tar.gz
 ```
 For metric
 ```
 wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
-wee_extension --install inigo-metric.tar.gz
+sudo wee_extension --install inigo-metric.tar.gz
 ```
 
 ### Using offset rain times (optional)
@@ -154,6 +154,8 @@ sudo systemctl restart weewx
 ### Setting up the app
 
 Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;example&gt;.com/weewx/inigo-settings.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
+
+Once saved the settings are cached by the app. If you need to tell the app to re-download the settings, you swipe from the left side of any screen to open the settings pane.
 
 ### Notes about manual data updates in the app
 If you wish to do manual updates you can refresh the app screens by swiping down. Current version can check for a WiFi connection before automatically updating. Forcing a refresh on any of the screens will download fresh data regardless of how you are connected to the internet.
