@@ -112,7 +112,7 @@ I've been testing weeWX 4.0 using python 3 and haven't needed any changes to kee
 
 ### weeWX 5.0
 
-Notes about weeWX 5.0 go here.
+So far everything seems to work fine under weeWX 5.0rc2-1
 
 ### Almanac (optional)
 
