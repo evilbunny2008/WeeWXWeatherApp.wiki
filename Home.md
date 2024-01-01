@@ -41,7 +41,6 @@ For imperial on weeWX 5.x and above
 ```
 wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
 sudo weectl extension install inigo-imperial.tar.gz
-systemctl restart weewx.service
 ```
 
 For metric on weeWX 4.x or lower
@@ -53,7 +52,6 @@ For metric on weeWX 5.x or above
 ```
 wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
 sudo weectl extension install inigo-metric.tar.gz
-systemctl restart weewx.service
 ```
 
 ### Step 2, Almanac (optional)
@@ -88,10 +86,6 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 #else
 |||#slurp
 #end if
-```
-
-```
-systemctl restart weewx.service
 ```
 
 ### Step 6, installing the app
@@ -140,7 +134,6 @@ For imperial on weeWX 5.x and above
 ```
 wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
 sudo weectl extension install inigo-imperial.tar.gz
-systemctl restart weewx.service
 ```
 
 For metric on weeWX 4.x or lower
@@ -152,7 +145,6 @@ For metric on weeWX 5.x or above
 ```
 wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
 sudo weectl extension install inigo-metric.tar.gz
-systemctl restart weewx.service
 ```
 
 ### Using offset rain times (optional)
@@ -165,10 +157,6 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 #else
 |||#slurp
 #end if
-```
-
-```
-systemctl restart weewx.service
 ```
 
 ### Inigo-Settings.txt
