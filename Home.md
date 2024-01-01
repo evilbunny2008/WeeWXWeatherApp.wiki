@@ -10,6 +10,7 @@ Unlike general weather apps, which get information from third party websites, th
    - [Preparing weeWX](#preparing-weewx)
    - [weeWX 3.9.x](#weewx-39x)
    - [weeWX 4.0](#weewx-40)
+   - [weeWX 5.0](#weewx-50)
    - [Almanac (optional)](#almanac-optional)
    - [Installing the Inigo data extension](#installing-the-inigo-data-extension)
    - [Inigo-Settings.txt](#inigo-settingstxt)
@@ -31,22 +32,35 @@ Unlike general weather apps, which get information from third party websites, th
 In case you want the short version, below is the concise steps:
 
 ### Step 1, install the Inigo extension for weeWX.
-For imperial
+For imperial on weeWX 4.x or lower
 ```
 wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
 sudo wee_extension --install inigo-imperial.tar.gz
 ```
-For metric
+For imperial on weeWX 5.x and above
+```
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
+sudo weectl extension install inigo-imperial.tar.gz
+systemctl restart weewx.service
+```
+
+For metric on weeWX 4.x or lower
 ```
 wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
 sudo wee_extension --install inigo-metric.tar.gz
 ```
+For metric on weeWX 5.x or above
+```
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
+sudo weectl extension install inigo-metric.tar.gz
+systemctl restart weewx.service
+```
+
 ### Step 2, Almanac (optional)
 
 If you would like to see moon rise/set in the app, you just need to install pyephem.
 ```
-sudo apt-get -y install python3-dev python3-pip
-sudo pip3 install pyephem
+sudo apt-get -y install python3-pyephem
 ```
 
 ### Step 3, Restarting weeWX
@@ -76,6 +90,10 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 #end if
 ```
 
+```
+systemctl restart weewx.service
+```
+
 ### Step 6, installing the app
 
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
@@ -98,27 +116,43 @@ Starting in 3.9.x a default unit option was introduced in weeWX. Please visit th
 
 I've been testing weeWX 4.0 using python 3 and haven't needed any changes to keep the Inigo skin working.
 
+### weeWX 5.0
+
+Notes about weeWX 5.0 go here.
+
 ### Almanac (optional)
 
 There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, for more details on this check out [this link](https://pypi.python.org/pypi/ephem/). To get this add-on simply run the following command to enable it.
 ```
-sudo apt-get -y install python3-dev python3-pip
-sudo pip3 install pyephem
+sudo apt-get -y install python3-ephem
 ```
 
 ### Installing the Inigo data extension
 
 Firstly you need to install the Inigo data extension, this will automatically create the inigo-data.txt.tmpl and make suitable changes to weewx.conf which will then generate the inigo-data.txt file needed by the app. 
 
-For imperial
+For imperial on weeWX 4.x or lower
 ```
 wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
 sudo wee_extension --install inigo-imperial.tar.gz
 ```
-For metric
+For imperial on weeWX 5.x and above
+```
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
+sudo weectl extension install inigo-imperial.tar.gz
+systemctl restart weewx.service
+```
+
+For metric on weeWX 4.x or lower
 ```
 wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
 sudo wee_extension --install inigo-metric.tar.gz
+```
+For metric on weeWX 5.x or above
+```
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
+sudo weectl extension install inigo-metric.tar.gz
+systemctl restart weewx.service
 ```
 
 ### Using offset rain times (optional)
@@ -131,6 +165,10 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 #else
 |||#slurp
 #end if
+```
+
+```
+systemctl restart weewx.service
 ```
 
 ### Inigo-Settings.txt
