@@ -59,7 +59,7 @@ sudo weectl extension install inigo-metric.tar.gz
 
 If you would like to see moon rise/set in the app, you just need to install pyephem.
 ```
-sudo apt-get -y install python3-pyephem
+sudo apt -y install python3-ephem
 ```
 
 ### Step 3, Restarting weeWX
@@ -123,7 +123,7 @@ So far everything seems to work fine under weeWX 5.0rc2-1
 
 There is a python plugin for getting more almanac information beyond the simple sunrise and sunset, for more details on this check out [this link](https://pypi.python.org/pypi/ephem/). To get this add-on simply run the following command to enable it.
 ```
-sudo apt-get -y install python3-ephem
+sudo apt -y install python3-ephem
 ```
 
 ### Installing the Inigo data extension
