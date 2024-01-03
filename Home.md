@@ -10,6 +10,7 @@ Unlike general weather apps, which get information from third party websites, th
    - [Preparing weeWX](#preparing-weewx)
    - [weeWX 3.9.x](#weewx-39x)
    - [weeWX 4.0](#weewx-40)
+   - [weeWX 4.6](#weewx-46)
    - [weeWX 5.0](#weewx-50)
    - [Almanac (optional)](#almanac-optional)
    - [Installing the Inigo data extension](#installing-the-inigo-data-extension)
@@ -109,6 +110,10 @@ Starting in 3.9.x a default unit option was introduced in weeWX. Please visit th
 ### weeWX 4.0
 
 I've been testing weeWX 4.0 using python 3 and haven't needed any changes to keep the Inigo skin working.
+
+### weeWX 4.6
+
+Need a new copy of Since.py, grab the extension again and reinstall it over the top
 
 ### weeWX 5.0
 
