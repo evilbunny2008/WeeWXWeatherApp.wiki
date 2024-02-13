@@ -117,7 +117,7 @@ Need a new copy of Since.py, grab the extension again and reinstall it over the 
 
 ### weeWX 5.0
 
-So far everything seems to work fine under weeWX 5.0rc2-1
+So far everything seems to work fine under weeWX 5.0.x
 
 ### Almanac (optional)
 
