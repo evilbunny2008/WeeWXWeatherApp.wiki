@@ -2,27 +2,6 @@
 
 Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWX](http://weeWX.com).
 
-## Contents
-
- - [Screen Shots](#screen-shots)
- - [Concise Instructions](#concise-instructions)
- - [Expanded Installation Instructions](#expanded-installation-instructions)
-   - [Preparing weeWX](#preparing-weewx)
-   - [weeWX 3.9](#weewx-39)
-   - [weeWX 4.0](#weewx-40)
-   - [weeWX 4.6](#weewx-46)
-   - [weeWX 5.0](#weewx-50)
-   - [Almanac (optional)](#almanac-optional)
-   - [Installing the Inigo data extension](#installing-the-inigo-data-extension)
-   - [Inigo-Settings.txt](#inigo-settingstxt)
-   - [Using offset rain times (optional)](#using-offset-rain-times-optional)
-   - [Restarting weeWX](#restarting-weewx)
-   - [Setting up the app](#setting-up-the-app)
-   - [Home Screen Widget](#home-screen-widget)
-   - [Notes about manual updates](#notes-about-manual-data-updates-in-the-app)
- - [License](#license)
- - [Credits](#credits)
-
 ## Screen Shots
 
 <img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/raw/master/screenshots/Screenshot_20181021-181146.jpg"> <img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/Screenshot_20181021-181157.jpg"> <img width="300px" src="https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/Screenshot_20181021-181214.jpg">
