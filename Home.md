@@ -8,7 +8,7 @@ Unlike general weather apps, which get information from third party websites, th
  - [Concise Instructions](#concise-instructions)
  - [Expanded Installation Instructions](#expanded-installation-instructions)
    - [Preparing weeWX](#preparing-weewx)
-   - [weeWX 3.9.x](#weewx-39x)
+   - [weeWX 3.9](#weewx-39)
    - [weeWX 4.0](#weewx-40)
    - [weeWX 4.6](#weewx-46)
    - [weeWX 5.0](#weewx-50)
@@ -103,9 +103,9 @@ Once saved the settings are cached by the app. If you need to tell the app to re
 
 Before you can use the app, you need to prepare weeWX with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWX, you can find more details on the [weeWX website](http://weewx.com/downloads/).
 
-### weeWX 3.9.x
+### weeWX 3.9
 
-Starting in 3.9.x a default unit option was introduced in weeWX. Please visit the upgrading to 3.9 section of [weeWX documentation](http://weewx.com/docs/upgrading.htm#Skin_defaults) for more details.
+Starting in 3.9 a default unit option was introduced in weeWX. Please visit the upgrading to 3.9 section of [weeWX documentation](http://weewx.com/docs/upgrading.htm#Skin_defaults) for more details.
 
 ### weeWX 4.0
 
