@@ -1,12 +1,3 @@
-# Radar URLs
-
-  - [Windy.com](#windycom)
-  - [Bureau of Meteorology - Australia](#bureau-of-meteorology---australia)
-  - [NiederschlagsRadar - Germany](#niederschlagsradar---germany)
-  - [Meteo60 - France](#meteo60---france)
-  - [Meteox.com - Europe](#meteoxcom---europe)
-  - [RainViewer.com](#rainviewercom)
-
 Below is a list of radar images that have been tested in the app.
 
 ## [Windy.com](https://windy.com)
