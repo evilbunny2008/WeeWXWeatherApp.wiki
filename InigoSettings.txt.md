@@ -1,29 +1,3 @@
-# Contents
-
- - [Overview](#overview)
- - [Data URL](#data-url)
- - [Radar Type](#radar-type)
- - [Radar URL](#radar-url)
- - [Forecast Setting](#forecast-setting)
-   - [Yahoo! Forecasts](#yahoo-forecasts)
-   - [Weatherzone Forecasts](#weatherzone-forecasts)
-   - [YR.no Forecasts](#yrno-forecasts)
-   - [Met.NO Forecasts](#metno-forecasts)
-   - [Australian Bureau of Meteorology](#australian-bureau-of-meteorology-forecasts)
-   - [World Meteorology Organisation Forecasts](#world-meteorology-organisation-forecasts)
-   - [Weather.gov Forecasts](#weathergov-forecasts)
-   - [Weather.gc.ca Forecasts](#weathergcca-forecasts)
-   - [MetOffice.gov.uk Forecasts](#metofficegovuk-forecasts)
-   - [AEMET.es Forecasts](#aemetes-forecasts)
-   - [DWD.de Forecasts](#dwdde-forecasts)
-   - [MetService.com Forecasts](#metservicecom)
-   - [OpenWeatherMap.org Forecasts](#openweathermaporg-forecasts)
-   - [MET.ie Forecasts](#metie-forecasts)
-   - [IlMeteo Forecasts](#ilmeteo-forecasts)
-   - [TempoItalia Forecasts](#tempoitalia-forecasts)
- - [Webcam URL](#webcam-url)
- - [Custom URL](#custom-url)
-
 # Overview
 
 To let the app know from where to download information we use a meta configuration file, this file contains all the details of your setup. By doing this we eliminate most typing on phones and tablets, this reduces most data entry on your phone, which saves you from entering long radar URLs from WeatherUnderground. I have provided an example [inigo-settings.txt](https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-settings.txt) file, which you can save to your website in the weeWX website directory, this is usually saved as /var/www/weewx/inigo-settings.txt.
