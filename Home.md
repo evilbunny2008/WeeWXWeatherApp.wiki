@@ -14,23 +14,23 @@ In case you want the short version, below is the concise steps:
 ### Step 1, install the Inigo extension for weeWX.
 For imperial on weeWX 4.x or lower
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
 sudo wee_extension --install inigo-imperial.tar.gz
 ```
 For imperial on weeWX 5.x and above
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
 sudo weectl extension install inigo-imperial.tar.gz
 ```
 
 For metric on weeWX 4.x or lower
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
 sudo wee_extension --install inigo-metric.tar.gz
 ```
 For metric on weeWX 5.x or above
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
 sudo weectl extension install inigo-metric.tar.gz
 ```
 
@@ -111,23 +111,23 @@ Firstly you need to install the Inigo data extension, this will automatically cr
 
 For imperial on weeWX 4.x or lower
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
 sudo wee_extension --install inigo-imperial.tar.gz
 ```
 For imperial on weeWX 5.x and above
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
 sudo weectl extension install inigo-imperial.tar.gz
 ```
 
 For metric on weeWX 4.x or lower
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
 sudo wee_extension --install inigo-metric.tar.gz
 ```
 For metric on weeWX 5.x or above
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
 sudo weectl extension install inigo-metric.tar.gz
 ```
 
