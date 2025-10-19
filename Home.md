@@ -94,9 +94,9 @@ I've been testing weeWX 4.0 using python 3 and haven't needed any changes to kee
 
 Need a new copy of Since.py, grab the extension again and reinstall it over the top
 
-### weeWX 5.0
+### weeWX 5.x
 
-So far everything seems to work fine under weeWX 5.0.x
+So far everything seems to work fine under weeWX 5.x
 
 ### Almanac (optional)
 
