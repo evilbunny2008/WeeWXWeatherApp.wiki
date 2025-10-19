@@ -1,1 +1,1 @@
-### [&copy; 2024 by evilbunny](https://evilbunny.org)
+### [&copy; 2024-2025 by evilbunny](https://evilbunny.org)
