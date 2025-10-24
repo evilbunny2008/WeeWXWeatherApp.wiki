@@ -90,7 +90,7 @@ forecast=https://api.met.no/weatherapi/locationforecast/2.0/compact?altitude=10&
 
 ### Australian Bureau of Meteorology Forecasts
 
-#### NOTE: The BoM published a completely new website and this option may no longer usable...
+#### NOTE: The BoM published a completely new website and the bom2 option may no longer be usable, so scroll down for details on using the bom3 method...
 
 The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use this method firstly [find your town or city](http://www.bom.gov.au/places/), then grab the URL and paste it into the settings file. For example to get the forecast for Sydney, NSW, Australia you would use the following settings:
 
@@ -100,6 +100,8 @@ forecast=http://www.bom.gov.au/places/nsw/sydney/
 ```
 
 Note: While most, if not all, places are listed, only towns in the above files have summary text forecasts.
+
+#### BOM3 Method...
 
 BoM introduced a JSON based forecast option, to utilise this forecast in the app you need to get the 7 digit/letter geohash using the following URL, replace the lat/lon below with the lat/lon of your actual location, the link below is for Mascot, NSW:
 
