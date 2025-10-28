@@ -1,6 +1,6 @@
 ## weeWXWeatherApp -- A weather app for weeWX users
 
-Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWX](http://weeWX.com).
+Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWX](https://weeWX.com).
 
 ## Screen Shots
 
@@ -14,23 +14,23 @@ In case you want the short version, below is the concise steps:
 ### Step 1, install the Inigo extension for weeWX.
 For imperial on weeWX 4.x or lower
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-imperial.tar.gz
 sudo wee_extension --install inigo-imperial.tar.gz
 ```
 For imperial on weeWX 5.x and above
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-imperial.tar.gz
 sudo weectl extension install inigo-imperial.tar.gz
 ```
 
 For metric on weeWX 4.x or lower
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-metric.tar.gz
 sudo wee_extension --install inigo-metric.tar.gz
 ```
 For metric on weeWX 5.x or above
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-metric.tar.gz
 sudo weectl extension install inigo-metric.tar.gz
 ```
 
@@ -49,7 +49,7 @@ sudo systemctl restart weewx
 
 ### Step 4, create inigo-settings.txt
 ```
-sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-settings.txt
+sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
 You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWXWeatherApp/wiki/InigoSettings.txt)
@@ -58,7 +58,7 @@ Once you're happy with your changes press ctrl+x to exit and save.
 
 ### Step 5, using offset rain times (optional)
 
-Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.tmpl and paste the following into it:
+Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](https://www.bom.gov.au). To enable this simply edit /etc/weewx/since.tmpl and paste the following into it:
 
 ```
 #if $varExists('since')
@@ -72,7 +72,7 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
-On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually http://&lt;example&gt;.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
+On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually https://&lt;example&gt;.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
 
 Once saved the settings are cached by the app. If you need to tell the app to re-download the settings, you swipe from the left side of any screen to open the settings pane.
 
@@ -80,11 +80,11 @@ Once saved the settings are cached by the app. If you need to tell the app to re
 
 ### Preparing weeWX
 
-Before you can use the app, you need to prepare weeWX with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWX, you can find more details on the [weeWX website](http://weewx.com/downloads/).
+Before you can use the app, you need to prepare weeWX with an extension and a meta config file telling the app where to get data, radar images and forecasts. To find out more about setting up and running weeWX, you can find more details on the [weeWX website](https://weewx.com/downloads/).
 
 ### weeWX 3.9
 
-Starting in 3.9 a default unit option was introduced in weeWX. Please visit the upgrading to 3.9 section of [weeWX documentation](http://weewx.com/docs/upgrading.htm#Skin_defaults) for more details.
+Starting in 3.9 a default unit option was introduced in weeWX. Please visit the upgrading to 3.9 section of [weeWX documentation](https://weewx.com/docs/upgrading.htm#Skin_defaults) for more details.
 
 ### weeWX 4.0
 
@@ -111,29 +111,29 @@ Firstly you need to install the Inigo data extension, this will automatically cr
 
 For imperial on weeWX 4.x or lower
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-imperial.tar.gz
 sudo wee_extension --install inigo-imperial.tar.gz
 ```
 For imperial on weeWX 5.x and above
 ```
-wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-imperial.tar.gz
+wget -O inigo-imperial.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-imperial.tar.gz
 sudo weectl extension install inigo-imperial.tar.gz
 ```
 
 For metric on weeWX 4.x or lower
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-metric.tar.gz
 sudo wee_extension --install inigo-metric.tar.gz
 ```
 For metric on weeWX 5.x or above
 ```
-wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.17/inigo-metric.tar.gz
+wget -O inigo-metric.tar.gz https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-metric.tar.gz
 sudo weectl extension install inigo-metric.tar.gz
 ```
 
 ### Using offset rain times (optional)
 
-Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](http://www.bom.gov.au). To enable this simply edit /etc/weewx/since.tmpl and paste the following into it:
+Historically rainfall is measured in Australia at 9am, so it's useful for comparison reasons to be able to display rain records matching time of day with the [Bureau of Meteorology](https://www.bom.gov.au). To enable this simply edit /etc/weewx/since.tmpl and paste the following into it:
 
 ```
 #if $varExists('since')
@@ -146,7 +146,7 @@ $since($hour=9).rain.sum.formatted|$since($hour=9,$today=False).rain.sum.formatt
 ### Inigo-Settings.txt
 
 ```
-sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/1.0.3/inigo-settings.txt
+sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/weeWXWeatherApp/releases/download/2.0.0/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
 You need to change the inigo-settings.txt to provide details about your weather stations. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWXWeatherApp/wiki/InigoSettings.txt)
@@ -163,7 +163,7 @@ sudo systemctl restart weewx
 
 ### Setting up the app
 
-Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be http://&lt;example&gt;.com/weewx/inigo-settings.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
+Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be https://&lt;example&gt;.com/weewx/inigo-settings.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
 
 Once saved the settings are cached by the app. If you need to tell the app to re-download the settings, you swipe from the left side of any screen to open the settings pane.
 
@@ -182,11 +182,11 @@ Source code is made available under the GPLv3 license, in the hope the code migh
 
 [Inigo Owen Jones](https://en.wikipedia.org/wiki/Inigo_Owen_Jones) was a meteorologist and farmer in Queensland, Australia.
 
-Big thanks to the [weeWX project](http://weewx.com), as this app wouldn't be possible otherwise.
+Big thanks to the [weeWX project](https://weewx.com), as this app wouldn't be possible otherwise.
 
 Thanks to Gary for creating the since.py file.
 
-Weather Icons from [WeatherIcons.io](https://erikflowers.github.io/weather-icons/) and [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)
+Weather Icons from [WeatherIcons.io](https://erikflowers.github.io/weather-icons/) and [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](https://creativecommons.org/licenses/by/3.0/)
 
 Forecast credits are available on the [InigoSettings wiki page](InigoSettings.txt#forecast-setting).
 
