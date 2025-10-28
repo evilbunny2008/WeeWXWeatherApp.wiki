@@ -90,13 +90,13 @@ forecast=https://api.met.no/weatherapi/locationforecast/2.0/compact?altitude=10&
 
 ### Australian Bureau of Meteorology Forecasts
 
-#### NOTE: The BoM published a completely new website and the bom2 option may no longer be usable, so scroll down for details on using the bom3 method...
+#### NOTE: The BoM published completely new html/css on their main website but they still have the old html/css running in secret at <a href="https://reg.bom.gov.au">https://reg.bom.gov.au</a>
 
 The [Australian Bureau of Meteorology](https://www.bom.gov.au/) publishes forecasts for many locations in Australia. To use this method firstly [find your town or city](http://www.bom.gov.au/places/), then grab the URL and paste it into the settings file. For example to get the forecast for Sydney, NSW, Australia you would use the following settings:
 
 ```
 fctype=bom2          
-forecast=http://www.bom.gov.au/places/nsw/sydney/
+forecast=http://reg.bom.gov.au/places/nsw/sydney/
 ```
 
 Note: While most, if not all, places are listed, only towns in the above files have summary text forecasts.
