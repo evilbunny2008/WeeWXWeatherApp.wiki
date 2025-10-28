@@ -4,7 +4,7 @@ Below is a list of radar images that have been tested in the app.
 
 <img src='https://github.com/evilbunny2008/weeWXWeatherApp/blob/master/screenshots/windy.com.png'>
 
- * https://embed.windy.com/embed2.html?lat=-34&lon=151&zoom=11&level=surface&overlay=radar&menu=&message=true&marker=&calendar=&pressure=true&type=map&location=coordinates&detail=&detailLat=-34&detailLon=150&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1
+ * https://embed.windy.com/embed.html?type=map&location=coordinates&metricRain=mm&metricTemp=°C&metricWind=km/h&zoom=11&overlay=radar&product=radar&level=surface&lat=-34&lon=151&message=false
 
 ## [Bureau of Meteorology - Australia](https://reg.bom.gov.au)
 
