@@ -6,11 +6,11 @@ Below is a list of radar images that have been tested in the app.
 
  * https://embed.windy.com/embed2.html?lat=-34&lon=151&zoom=11&level=surface&overlay=radar&menu=&message=true&marker=&calendar=&pressure=true&type=map&location=coordinates&detail=&detailLat=-34&detailLon=150&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1
 
-## [Bureau of Meteorology - Australia](http://www.bom.gov.au)
+## [Bureau of Meteorology - Australia](https://reg.bom.gov.au)
 
-<img width='300px' src='http://www.bom.gov.au/radar/IDR033.gif'>
+<img width='300px' src='https://reg.bom.gov.au/radar/IDR033.gif'>
 
-You can easily get static images from the Bureau of Meteorology by going to their [radar page](http://www.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file.
+You can easily get static images from the Bureau of Meteorology by going to their [radar page](https://reg.bom.gov.au/australia/radar/) and selecting the radar you are close to. Once you find a suitable image select 'single image', then right click on the image and copy the URL and put it in your settings.txt file.
 
 All of BoM's radar data is available on Weather Underground, and they can produce animated and zoomed in images not just regional overviews.
 
@@ -26,11 +26,11 @@ All of BoM's radar data is available on Weather Underground, and they can produc
 
 * https://www.meteo60.fr/foudre/carte_foudre_blitzortung_france_animation.gif
 
-## [Meteox.com - Europe](http://www.meteox.com)
+## [Meteox.com - Europe](https://www.meteox.com)
 
-<img width='300px' src='http://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur'>
+<img width='300px' src='https://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur'>
 
-* http://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur
+* https://www.meteox.com/images.aspx?jaar=-3&voor=&soort=loop1uur
 
 ## [RainViewer.com](https://www.rainviewer.com)
 
