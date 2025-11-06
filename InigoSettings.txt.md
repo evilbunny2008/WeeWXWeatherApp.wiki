@@ -223,7 +223,7 @@ forecast=https://www.tempoitalia.it/meteo/civitavecchia
 The webcam= line is optional, and is the url to a still jpeg image or motion jpeg file, that is then displayed in the app under the webcam tab. To save on mobile data, only one image per update period is downloaded, the app will download images regardless, be aware that this can chew up a lot of mobile data depending on your update settings.
 
 ```
-webcam=https://mx.cafesydney.com:8888/mjpg/video.mjpg
+webcam=http://220.233.144.165:8888/mjpg/video.mjpg
 ```
 
 # Custom URL
