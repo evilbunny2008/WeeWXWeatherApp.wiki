@@ -55,11 +55,11 @@ fctype=weatherzone
 forecast=624
 ```
 
-### Met.NO Forecasts
+### Met.no Forecasts
 
-YR.no forecasts are being replaced with Met.NO forecasts, and people should shift as soon as possible.
+YR.no forecasts are being replaced with Met.no forecasts, and people should shift as soon as possible.
 
-Met.NO offer world wide forecasts and can be used in the app by giving your latitude and longitude, the following example is for Sydney's Airport in Australia:
+Met.no offer world wide forecasts and can be used in the app by giving your latitude and longitude, the following example is for Sydney's Airport in Australia:
 
 ```
 fctype=met.no
