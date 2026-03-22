@@ -1,4 +1,4 @@
-Rain rates is a little more complicated than I expected, below is amounts in mm, time periods and notification severity.
+Rainrate alerts are a little more complex that just what PWS report as the current rainrate, below is totals of rain in mm, time periods and notification severity.
 
 | Period  | Watch | Warning | Severe |
 |---------|:-----:|--------:|:------:|
