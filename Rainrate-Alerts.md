@@ -1,0 +1,11 @@
+# Rainrate Alerts
+
+This is a little more complicated than I expected, below is amounts in mm, time periods and severity.
+
+| Period  | Watch | Warning | Severe |
+|---------|:-----:|--------:|:------:|
+| 10 min  | 6mm   | 10mm    | 20mm   |
+| 30 min  | 15mm  | 25mm    | 50mm   |
+| 1 hour  | 25mm  | 50mm    | 100mm  |
+| 6 hour  | 60mm  | 110mm   | 200mm  |
+| 24 hour | 100mm | 200mm   | 300mm  |
