@@ -1,6 +1,4 @@
-# Rainrate Alerts
-
-This is a little more complicated than I expected, below is amounts in mm, time periods and severity.
+Rain rates is a little more complicated than I expected, below is amounts in mm, time periods and notification severity.
 
 | Period  | Watch | Warning | Severe |
 |---------|:-----:|--------:|:------:|
