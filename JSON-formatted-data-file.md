@@ -28,4 +28,6 @@ To install the new plugin simply run the command below, but take note the stable
 sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/refs/tags/2.0.0.zip
 ```
 
-You also need to update the inigo-settings.txt file to change the data= line to end in .json instead of .txt and then in the app you will need to save the settings again as the app caches settings provided in the file.
+You need to update the [inigo-settings.txt](https://github.com/evilbunny2008/InigoPlugin/blob/main/inigo-settings.txt) file to have a jsondata= line and the url must end in .json instead of .txt and then in the app you will need to save the settings again as the app caches settings provided in the file.
+
+The same settings file can be used for both the new and old versions as the new version looks for a different data URL.
