@@ -16,6 +16,10 @@ Once you download and save to your website you need to customise the inigo-setti
 
 You can also specify a username and password as part of the URL if you use basic http authentication, eg https://&lt;username:password@example&gt;.com/weewx/inigo-data.txt.
 
+## NOTE
+
+From v1.99.108beta the app requires a jsondata= setting so that both the older versions of the app can co-exist in the same settings file.
+
 # Radar Type
 
 The radtype= line is optional, and currently supports "image" and "webpage" values. With radtype=image you can specify a gif, jpg, and mjpeg URLs. Using radtype=webpage you are able to display a complete webpage and this can be used for things like mobile html pages showing rain radar, for example:
