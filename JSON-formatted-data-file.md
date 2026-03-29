@@ -1,6 +1,6 @@
 ## Overview of changes and why
 
-Since the creation of the app and the Inigo plugin for weeWX, the Cheetah template was a CSV based format that had increasingly been expanded over the years from a simple way to pass data relevant to my PHP based hobby weather website, at some point this even included a time period included twice by accident.
+Since the creation of the app and the [Inigo plugin](https://github.com/evilbunny2008/InigoPlugin/) for [weeWX](https://weewx.com/), the Cheetah template was a CSV based format that had increasingly been expanded over the years from a simple way to pass data relevant to my PHP based hobby weather website, at some point this even included a time period included twice by accident.
 
 With recent app development for temperature notifications there was a real need to predict the peak temperature of the day in real time, this required a major shift in how the data was output from weeWX for the app.
 
@@ -16,7 +16,8 @@ The big benefit is on the stats screen where text dates previously overlapped, n
 
 ## What does this mean in practice?
 
-The good news is you won't lose any data or statistics as that's all held in the weeWX database.
+The good news is you won't lose any data or statistics as that's all held in your weeWX database.
 
 However v1.99.108beta and later versions of the app won't be compatible with the old file format and you need to install the new version of the Inigo plugin as well.
 
+Another piece of good news is that weeWX has global default units and labels, an option that previously wasn't available, previous Inigo plugin versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
