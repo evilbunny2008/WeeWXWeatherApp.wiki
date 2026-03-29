@@ -6,7 +6,7 @@ It had become painfully obvious that a major redesign of both the output of the 
 
 A flexible JSON based formatted file has long been an ideal goal and as of v2.0.0 of the Inigo plugin and v1.99.108beta of the weeWX Weather App all the old CSV code is now gone.
 
-The template makes use of loops to create predictable names to reference each item of data, previously it was based on the position of the CSV column which was mostly meaningless for most people.
+The template makes use of loops to create predictable names to reference each item of data, previously it was based on the position of the CSV column which was meaningless to people.
 
 During the process of re-writing the Cheetah template, timestamps are now used instead of trying to manipulate date/time strings.
 
