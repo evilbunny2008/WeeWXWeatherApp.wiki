@@ -21,3 +21,9 @@ The good news is you won't lose any data or statistics as that's all held in you
 However v1.99.108beta and later versions of the app won't be compatible with the old file format and you need to install the new version of the Inigo plugin as well.
 
 Another piece of good news is that weeWX has global default units and labels, an option that previously wasn't available, previous Inigo plugin versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
+
+To install the new plugin simply run the command below, but take note the stable app version on Google Play can not handle the new format, only 108beta can. You can run both versions at the same time to support both the new and old formats, but you will need to manually install files so installs and reinstalls don't effect each other. The main requirement is the skin.conf and inigo-data.txt.tmpl and the inigo-since.py file if you have rainfall data reset at a different time of day other than midnight.
+
+```
+sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/refs/tags/2.0.0.zip
+```
