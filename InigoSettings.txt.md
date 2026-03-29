@@ -18,7 +18,7 @@ You can also specify a username and password as part of the URL if you use basic
 
 ## NOTE
 
-From v1.99.108beta the app requires a jsondata= setting so that both the older versions of the app can co-exist in the same settings file.
+From [v1.99.108beta the app](https://github.com/evilbunny2008/weeWXWeatherApp/releases/tag/1.99.108beta) requires a jsondata= setting so that both the older versions of the app can co-exist in the same settings file.
 
 # Radar Type
 
