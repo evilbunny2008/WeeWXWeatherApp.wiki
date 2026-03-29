@@ -1,0 +1,13 @@
+Since the creation of the app and the Inigo plugin for weeWX, the Cheetah template was a CSV based format that had increasingly been expanded over the years from a simple way to pass data relevant to my PHP based hobby weather website, at some point this even included a time period included twice by accident.
+
+With recent app development for temperature notifications there was a real need to predict the peak temperature of the day in real time, this required a major shift in how the data was output from weeWX for the app.
+
+It had become painfully obvious that a major redesign of both the output of the plugin and data handling in the app was the only way forward.
+
+A flexible JSON based formatted file has long been an ideal goal and as of v2.0.0 of the Inigo plugin and v1.99.108beta of the weeWX Weather App all the old CSV code is now gone.
+
+The template makes use of loops to create predictable names to reference each item of data, previously it was based on the position of the CSV column which was mostly meaningless for most people.
+
+During the process of re-writing the Cheetah template, timestamps are now used instead of trying to manipulate date/time strings.
+
+The big benefit is on the stats screen where text dates previously overlapped, no longer!
