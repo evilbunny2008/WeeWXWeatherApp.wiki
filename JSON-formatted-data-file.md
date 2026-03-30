@@ -24,7 +24,11 @@ Another piece of good news is that weeWX has global default units and labels, an
 
 ## Installing the Python numpy module
 
-The new version of the Inigo plugin makes use of the Python numpy module to try and detect the daily peak temperature in real time, to install do the following:
+It's surprisingly difficult to calculate when the daily peak temperature has been reached in real time, as passing clouds and other weather phenomenon can temporarily cause the temperatures to decrease before increasing again and given the right set of circumstances this can prematurely trigger notifications in the app.
+
+A possible way to detect peak daily temperature in real time is by using [a z-score algorithm](https://stackoverflow.com/questions/22583391/peak-signal-detection-in-realtime-timeseries-data/56451135#56451135) and to supply temperature data from loop packets to the algorithm.
+
+To install the numpy library so the peak detection algorithm can synthesise loop packet temperature data from archive records on startup do the following:
 
 ```
 sudo apt update
