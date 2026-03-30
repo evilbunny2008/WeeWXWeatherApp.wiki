@@ -61,10 +61,20 @@ To install the new Inigo plugin version just run the following command:
 sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/master.zip
 ```
 
-If you have an offset time for rainfall reset, use the `--since-hour` command line argument on first install, for 9am use `--since-hour 9`
+If you have an offset time for rainfall reset, use the `--since-hour` command line argument on first install.
 
+For 9am use `--since-hour 9`
+
+```
 sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/master.zip --since-hour 9
+```
 
-You need to update the [inigo-settings.txt](https://github.com/evilbunny2008/InigoPlugin/blob/main/inigo-settings.txt) file to have a jsondata= line and the url doesn't need to end in .json, as with previous versions the URL can be any valid URL that serves the JSON data such as PHP files that password protect the data and then in the app you will need to save the settings again as the app caches settings provided in the file.
+## Update the inigo-settings.txt file
 
-The same settings file can be used for both the new and old versions as the new version looks for a different data URL.
+You need to update the [inigo-settings.txt](https://github.com/evilbunny2008/InigoPlugin/blob/main/inigo-settings.txt) file to have a jsondata= line and the url doesn't need to end in .json.
+
+As with previous versions of the app the URL can be any valid URL that serves the JSON data, such as PHP scripts that enable password protection of your weather data.
+
+Then you will need to re-save the settings in the app again as the app caches settings provided by the settings file.
+
+The same settings file can be used for both the current stable and new beta versions of the app as the beta version use jsondata= for the URL to the data.
