@@ -22,11 +22,30 @@ However v1.99.108beta and later versions of the app won't be compatible with the
 
 Another piece of good news is that weeWX has global default units and labels, an option that previously wasn't available, previous Inigo plugin versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
 
+## Installing v2 of the Inigo plugin
+
+The new version of the Inigo plugin makes use of the python numpy module to try and detect the daily peak temperature in real time, to install do the following:
+
+```
+sudo apt update
+sudo apt -y install python3-numpy
+```
+
+or for PIP based installs:
+
+```
+pip install numpy
+```
+
 To install the new plugin simply run the command below, but take note the stable app version on Google Play can not handle the new format, only 108beta can. You can run both versions at the same time to support both the new and old formats, but you will need to manually install files so installs and reinstalls don't effect each other. The main requirement is the [metric skin.conf](https://github.com/evilbunny2008/InigoPlugin/blob/0f10e8336c077c2705cf3d883b878c30328dc5ca/Metric/skins/Inigo/skin.conf) or the [imperial skin.conf](https://github.com/evilbunny2008/InigoPlugin/blob/0f10e8336c077c2705cf3d883b878c30328dc5ca/Imperial/skins/Inigo/skin.conf) and [inigo-data.txt.tmpl](https://github.com/evilbunny2008/InigoPlugin/blob/0f10e8336c077c2705cf3d883b878c30328dc5ca/Metric/skins/Inigo/inigo-data.txt.tmpl) and the [inigo-since.py](https://github.com/evilbunny2008/InigoPlugin/blob/0f10e8336c077c2705cf3d883b878c30328dc5ca/Imperial/bin/user/inigo-since.py) file if you have rainfall data reset at a different time of day other than midnight. alltime.py is no longer required as the xstats.py script provides the functionality the script provided.
 
 ```
-sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/refs/tags/2.0.0.zip
+sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/master.zip
 ```
+
+If you have an offset time for rainfall reset, use the `--since-hour` command line argument on first install, for 9am use `--since-hour 9`
+
+sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/master.zip --since-hour 9
 
 You need to update the [inigo-settings.txt](https://github.com/evilbunny2008/InigoPlugin/blob/main/inigo-settings.txt) file to have a jsondata= line and the url doesn't need to end in .json, as with previous versions the URL can be any valid URL that serves the JSON data such as PHP files that password protect the data and then in the app you will need to save the settings again as the app caches settings provided in the file.
 
