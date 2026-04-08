@@ -11,7 +11,7 @@ First you'll need to jump to the [Inigo Plugin repository](https://github.com/ev
 ### Inigo-Settings.txt
 
 ```
-sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/InigoPlugin/raw/refs/heads/main/inigo-settings.txt
+sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/InigoPlugin/raw/refs/heads/master/inigo-settings.txt
 sudo nano /var/www/weewx/inigo-settings.txt
 ```
 
