@@ -6,7 +6,7 @@ With recent app development for temperature notifications there was a real need 
 
 It had become painfully obvious that a major redesign of both the output of the plugin and data handling in the app was the only way forward.
 
-A flexible JSON based formatted file has long been an ideal goal and as of [v2.0.0 of the Inigo plugin](https://github.com/evilbunny2008/InigoPlugin/releases/latest) and [v1.99.108beta of the weeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/releases/tag/1.99.108beta) all the old CSV code is now gone.
+A flexible JSON based formatted file has long been an ideal goal and as of [v2.0.0 of the Inigo plugin](https://github.com/evilbunny2008/InigoPlugin/releases/latest) and [v1.99.108beta of the weeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/releases/latest) all the old CSV code is now gone.
 
 The template makes use of loops to create predictable names to reference each item of data, previously it was based on the position of the CSV column which was meaningless to people.
 
