@@ -18,9 +18,9 @@ The big benefit is on the stats screen where text dates previously overlapped, n
 
 The good news is you won't lose any data or statistics as that's all held in your weeWX database.
 
-However v1.99.108beta and later versions of the app won't be compatible with the old file format and you need to install the new version of the Inigo plugin as well.
+However v1.99.108beta and later versions of the app aren't compatible with the old file format and you will need to install the new version of the Inigo plugin.
 
-Another piece of good news is that weeWX has global default units and labels, an option that previously wasn't available, previous Inigo plugin versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
+Another piece of good news is that weeWX now has global default units and labels, an option that previously wasn't available, previous Inigo plugin versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
 
 ## Installing the Python numpy module
 
