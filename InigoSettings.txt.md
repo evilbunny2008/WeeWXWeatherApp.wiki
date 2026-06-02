@@ -49,16 +49,6 @@ fctype=yahoo
 forecast=https://www.yahoo.com/news/weather/australia/sydney/sydney-23388205
 ```
 
-### Weatherzone Forecasts
-If you would prefer to get forecasts from [WeatherZone.com.au](https://www.weatherzone.com.au/world/), you need to get the location ID from Weatherzone's website. The easiest way is to search for the town/suburb and then mouse over the RSS icon and get the lc= value. For example the location ID for [Sydney, NSW, AU](https://rss.weatherzone.com.au/?u=12994-1285&lt=aploc&lc=624&obs=0&fc=1&warn=0) is 624, the important bit of the link is lc=624 part of the URI.
-
-Once you have the ID, save it as forecast=624. Finally you need to tell the app to use weatherzone instead of Yahoo and you do this by adding fctype=weatherzone to your inigo-settings.txt
-
-```
-fctype=weatherzone
-forecast=624
-```
-
 ### Met.no Forecasts
 
 YR.no forecasts are being replaced with Met.no forecasts, and people should shift as soon as possible.
