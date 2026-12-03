@@ -48,23 +48,6 @@ Browsers that don't understand intent:// links, such as Firefox, can use the pla
 </a>
 ```
 
-### Putting it all together
-
-Desktop browsers and iPhones can't open either link, so it's a good idea to also show the URL to the settings file so people can enter it into the app by hand:
-
-```html
-<p>
-  <a href="intent://config?url=https%3A%2F%2Fexample.com%2Fweewx%2Finigo-settings.txt#Intent;scheme=weewx;package=com.odiousapps.weewxweather;end">
-    Set up the weeWX Weather App</a>
-  (or <a href="weewx://config?url=https%3A%2F%2Fexample.com%2Fweewx%2Finigo-settings.txt">open it if it's already installed</a>)
-</p>
-<p>
-  Get the app from <a href="https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather">Google Play</a>
-  or <a href="https://f-droid.org/packages/com.odiousapps.weewxweather/">F-Droid</a>, then enter
-  <code>https://example.com/weewx/inigo-settings.txt</code> into the settings.
-</p>
-```
-
 ### Notes
 
 - Older versions of the app don't understand these links. The intent:// link sends people with an older version to Google Play so they can update.
