@@ -1,6 +1,6 @@
 ### Duplicated reports, public one omits inHumidity and inTemp
 
-Because all the database processing was split into the [Aggregate Values extension](https://github.com/evilbunny2008/AggregatedValues), having duplicate reports only requires a tiny amount of CPU time to produce a second, third or even fourth report with shared same values.
+Because all the database processing was split into the [Aggregate Values extension](https://github.com/evilbunny2008/AggregatedValues), having duplicate reports only requires a tiny amount of CPU time to produce a second, third or even fourth report with many of the values in common.
 
 The Inigo extension has been updated to publish a public version of JSON files without inTemp and inHumidity, and a secondary set that copies the JSON files into a separate directory which can be password protected.
 
