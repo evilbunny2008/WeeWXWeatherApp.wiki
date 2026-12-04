@@ -22,7 +22,7 @@ Websites aren't able to tell if an app is installed, but most Android browsers (
 
 ```html
 <a href="intent://config?url=https%3A%2F%2Fexample.com%2Fweewx%2Finigo-settings.txt#Intent;scheme=weewx;package=com.odiousapps.weewxweather;end">
-  Set up the weeWX Weather App
+  Set up the WeeWX Weather App
 </a>
 ```
 
@@ -34,7 +34,7 @@ If you'd rather send people who don't have the app to a different page, for exam
 
 ```html
 <a href="intent://config?url=https%3A%2F%2Fexample.com%2Fweewx%2Finigo-settings.txt#Intent;scheme=weewx;package=com.odiousapps.weewxweather;S.browser_fallback_url=https%3A%2F%2Fexample.com%2Fweewx%2Fget-the-app.html;end">
-  Set up the weeWX Weather App
+  Set up the WeeWX Weather App
 </a>
 ```
 
@@ -44,7 +44,7 @@ Browsers that don't understand intent:// links, such as Firefox, can use the pla
 
 ```html
 <a href="weewx://config?url=https%3A%2F%2Fexample.com%2Fweewx%2Finigo-settings.txt">
-  Set up the weeWX Weather App
+  Set up the WeeWX Weather App
 </a>
 ```
 
