@@ -75,15 +75,13 @@ Note: While most, if not all, places are listed, only towns in the above files h
 
 #### BOM3 Method...
 
-BoM has a JSON based forecast option, to utilise this forecast in the app you need to get the 7 digit/letter geohash using the following URL, replace the lat/lon below with the lat/lon of your actual location, the link below is for Mascot, NSW:
+BoM has a JSON based forecast option, **however this was significantly changed on the 9th of December 2026** and you need v2.3.0 or later.
 
-```https://api.weather.bom.gov.au/v1/locations?search=-33.9365,151.1664```
-
-Then plug the details in your settings file:
+To utilise this forecast in the app you need to add the following to the settings file:
 
 ```
 fctype=bom3
-forecast=r3gwbqz
+forecast=[place name] [state]
 ```
 
 ### World Meteorology Organisation Forecasts
