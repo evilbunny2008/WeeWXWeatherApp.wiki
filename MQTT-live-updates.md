@@ -2,13 +2,17 @@
 
 Install the [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) extension
 
-```sudo weectl extension install -y https://github.com/evilbunny2008/AggregatedValues/archive/refs/tags/1.0.1.zip```
+```sh
+sudo weectl extension install -y https://github.com/evilbunny2008/AggregatedValues/archive/refs/tags/1.0.1.zip
+```
 
 Then modify your weewx.conf file, copy from the [weewx-sample.conf](https://github.com/evilbunny2008/AggregatedValues/blob/main/weewx-sample.conf) configuration stanza that exposes all currently supported values in the app.
 
 Next, install the [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) extension, this tracks rain amounts between archive records.
 
-```sudo weectl extension install -y https://github.com/evilbunny2008/SinceLastArchiveAccumulator/archive/refs/tags/0.0.2.zip```
+```sh
+sudo weectl extension install -y https://github.com/evilbunny2008/SinceLastArchiveAccumulator/archive/refs/tags/0.0.2.zip
+```
 
 Next, install the [MQTT Publish](https://github.com/evilbunny2008/MQTTPublish) extension
 
@@ -18,7 +22,9 @@ Then modify your weewx.conf file, copy from the [sample weewx.conf](https://gith
 
 Then restart weeWX
 
-```sudo systemctl restart weewx.service```
+```sh
+sudo systemctl restart weewx.service
+```
 
 Now update the inigo-settings.txt file with your MQTT server details, if you allow anonymous users to connect leave off the username and password
 
