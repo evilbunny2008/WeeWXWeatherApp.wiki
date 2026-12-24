@@ -4,18 +4,18 @@ Unlike general weather apps, which get information from third party websites, th
 
 ## Installation
 
-### Installing the Inigo Plugin
+### Installing the weewx-inigo extension
 
 First you'll need to jump to the [weewx-inigo extension](https://github.com/evilbunny2008/weewx-inigo/) repository and install it in WeeWX.
 
-### Inigo-Settings.txt
+### inigo-settings.txt
 
 ```
-sudo wget -O /var/www/html/weewx/inigo-settings.txt https://github.com/evilbunny2008/InigoPlugin/raw/refs/heads/master/inigo-settings.txt
+sudo wget -O /var/www/html/weewx/inigo-settings.txt https://github.com/evilbunny2008/weewx-inigo/blob/main/inigo-settings.txt
 sudo nano /var/www/html/weewx/inigo-settings.txt
 ```
 
-You need to change the inigo-settings.txt to provide details about your weather station. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWXWeatherApp/wiki/InigoSettings.txt)
+You need to change the inigo-settings.txt to provide details about your weather station. Full details are available [in the wiki](https://github.com/evilbunny2008/WeeWXWeatherApp/wiki/inigo_settings.txt)
 
 Once you're happy with your changes press ctrl+x to exit and save.
 
@@ -23,13 +23,13 @@ Once you're happy with your changes press ctrl+x to exit and save.
 
 You can now get the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather).
 
-On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually https://&lt;example&gt;.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
+On first boot the app will prompt you for the URL to your inigo-settings.txt file, this is usually https://example.com/weewx/inigo-settings.txt, once entered click save and in a few seconds you should be up and running.
 
 Once saved the settings are cached by the app. If you need to tell the app to re-download the settings, you swipe from the left side of any screen to open the settings pane.
 
 ### Setting up the app
 
-Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be https://&lt;example&gt;.com/weewx/inigo-settings.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
+Once you install and run the app from [Google Play](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) the settings box will appear on first boot asking for the URL to the inigo-settings.txt file, if you saved this in the weewx directory this will usually be https://example.com/weewx/inigo-settings.txt. Simply enter in the URL and click 'Save Settings', the app will then check to make sure the details in inigo-settings.txt is valid and will trigger a download of your weather information, once downloaded the app will then display the weather information.
 
 Once saved the settings are cached by the app. If you need to tell the app to re-download the settings, you swipe from the left side of any screen to open the settings pane.
 
@@ -56,12 +56,10 @@ Source code is made available under the GPLv3 license, in the hope the code migh
 
 [Inigo Owen Jones](https://en.wikipedia.org/wiki/Inigo_Owen_Jones) was a meteorologist and farmer in Queensland, Australia.
 
-Big thanks to the [weeWX project](https://weewx.com), as this app wouldn't be possible otherwise.
-
-Thanks to Gary for creating the since.py file.
+Big thanks to the [WeeWX project](https://weewx.com), as this app wouldn't be possible otherwise.
 
 Weather Icons from [WeatherIcons.io](https://erikflowers.github.io/weather-icons/) and [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](https://creativecommons.org/licenses/by/3.0/)
 
-Forecast credits are available on the [InigoSettings wiki page](InigoSettings.txt#forecast-setting).
+Forecast credits are available on the [weewx-inigo wiki page](inigo_settings.txt#forecast-setting).
 
 This app is by [OdiousApps](https://odiousapps.com).
