@@ -60,6 +60,6 @@ Big thanks to the [WeeWX project](https://weewx.com), as this app wouldn't be po
 
 Weather Icons from [WeatherIcons.io](https://erikflowers.github.io/weather-icons/) and [FlatIcon](https://www.flaticon.com) and is licensed under [CC 3.0 BY](https://creativecommons.org/licenses/by/3.0/)
 
-Forecast credits are available on the [weewx-inigo wiki page](inigo_settings.txt#forecast-setting).
+Forecast credits are available on the [weewx-inigo](inigo_settings.txt#forecast-setting) wiki page.
 
 This app is by [OdiousApps](https://odiousapps.com).
