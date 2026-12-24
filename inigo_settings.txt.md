@@ -12,9 +12,9 @@ In the weeWX Weather App you are now able to use basic http auth as part of the 
 
 # Data URL
 
-Once you download and save to your website you need to customise the inigo-settings.txt file, and using the default settings as a guide only. The data= line is the only required key-pair, as that pulls in all the information from your weeWX setup. The data= line needs to be the URL to the inigo-data.txt file, this is usually https://&lt;example&gt;.com/weewx/inigo-data.txt.
+Once you download and save to your website you need to customise the inigo-settings.txt file, and using the default settings as a guide only. The data= line is the only required key-pair, as that pulls in all the information from your weeWX setup. The data= line needs to be the URL to the inigo data files, this is usually https://&lt;example&gt;.com/weewx/inigo-data.json
 
-You can also specify a username and password as part of the URL if you use basic http authentication, eg https://&lt;username:password@example&gt;.com/weewx/inigo-data.txt.
+You can also specify a username and password as part of the URL if you use basic http authentication, eg https://&lt;username:password@example&gt;.com/weewx/inigo-data.json
 
 ## NOTE
 
