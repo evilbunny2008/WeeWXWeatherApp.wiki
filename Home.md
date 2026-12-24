@@ -6,7 +6,7 @@ Unlike general weather apps, which get information from third party websites, th
 
 ### Installing the weewx-inigo extension
 
-First you'll need to jump to the [weewx-inigo extension](https://github.com/evilbunny2008/weewx-inigo/) repository and install it in WeeWX.
+First you'll need to jump to the [weewx-inigo](https://github.com/evilbunny2008/weewx-inigo/) extension repository and install it in WeeWX.
 
 ### inigo-settings.txt
 
