@@ -1,10 +1,10 @@
-### How to get MQTT updates working in the weeWX Weather App
+### How to get MQTT updates working in the WeeWX Weather App
 
 Install the [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) extension
 
 ```sudo weectl extension install -y https://github.com/evilbunny2008/AggregatedValues/archive/refs/tags/1.0.1.zip```
 
-Then modify your weewx.conf file, copy from the [sample weewx.conf](https://github.com/evilbunny2008/AggregatedValues/blob/main/weewx-sample.conf) configuration stanza that exposes all currently supported values in the app.
+Then modify your weewx.conf file, copy from the [weewx-sample.conf](https://github.com/evilbunny2008/AggregatedValues/blob/main/weewx-sample.conf) configuration stanza that exposes all currently supported values in the app.
 
 Next, install the [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) extension, this tracks rain amounts between archive records.
 
