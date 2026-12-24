@@ -1,12 +1,12 @@
 ## Overview of changes and why
 
-Since the creation of [the weeWX Weather App](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) and the [Inigo plugin](https://github.com/evilbunny2008/InigoPlugin/) for [weeWX](https://weewx.com/), the Cheetah template was a CSV based format that had increasingly been expanded over the years from a simple way to pass data relevant to my PHP based hobby weather website, at some point this even included a time period included twice by accident.
+Since the creation of the [WeeWX Weather App](https://play.google.com/store/apps/details?id=com.odiousapps.weewxweather) and the [weewx-inigo](https://github.com/evilbunny2008/weewx-inigo/) extension for [weeWX](https://weewx.com/), the Cheetah template was a CSV based format that had increasingly been expanded over the years from a simple way to pass data relevant to my PHP based hobby weather website, at some point this even included a time period included twice by accident.
 
 With recent app development for temperature notifications there was a real need to predict the peak temperature of the day in real time, this required a major shift in how the data was output from weeWX for the app.
 
 It had become painfully obvious that a major redesign of both the output of the plugin and data handling in the app was the only way forward.
 
-A flexible JSON based formatted file has long been an ideal goal and as of [v2.0.0 of the Inigo plugin](https://github.com/evilbunny2008/InigoPlugin/releases/latest) and [v2.0.0 of the weeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/releases/latest) all the old CSV code is now gone.
+A flexible JSON based formatted file has long been an ideal goal and as of v2 of the [weewx-inigo](https://github.com/evilbunny2008/InigoPlugin/releases/latest) extension and v2 of the [WeeWX Weather App](https://github.com/evilbunny2008/WeeWXWeatherApp/releases/latest) all the old CSV code is now gone.
 
 The JSON templates makes use of loops to create predictable names to reference each item of data, previously it was based on the position of the CSV column which was meaningless to people.
 
@@ -18,9 +18,9 @@ The big benefit is on the stats screen where text dates previously overlapped, n
 
 The good news is you won't lose any data or statistics as that's all held in your weeWX database.
 
-However v1.99.108beta and later versions of the app aren't compatible with the old file format and you will need to install the new version of the Inigo plugin.
+However v1.99.108beta and later versions of the app aren't compatible with the old file format and you will need to install the new version of the weewx-inigo extension.
 
-Another piece of good news is that weeWX now has global default units and labels, an option that previously wasn't available, previous Inigo plugin versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
+Another piece of good news is that weeWX now has global default units and labels, an option that previously wasn't available, previous weewx-inigo extension versions required packaging multiple variants with metric or imperial defaults for the Cheetah template.
 
 ## Installing the Python numpy module
 
@@ -41,21 +41,9 @@ or for PIP based installs:
 pip install numpy
 ```
 
-## Installing the new Inigo plugin
+## Installing v2 of the weewx-inigo extension
 
-To install the new Inigo plugin version just run the following command:
-
-```
-sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/master.zip
-```
-
-If you have an offset time for rainfall reset, use the `--since-hour` command line argument on first install.
-
-For 9am use `--since-hour 9`
-
-```
-sudo weectl extension install --yes --config /etc/weewx/weewx.conf https://github.com/evilbunny2008/InigoPlugin/archive/master.zip --since-hour 9
-```
+To install the current version just follow the instructions in the [README.md file](https://github.com/evilbunny2008/weewx-inigo/blob/main/README.md)
 
 ## Update the inigo-settings.txt file
 
