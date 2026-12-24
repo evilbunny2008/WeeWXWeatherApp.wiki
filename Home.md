@@ -1,18 +1,18 @@
-## weeWXWeatherApp -- A weather app for weeWX users
+## WeeWXWeatherApp -- A weather app for WeeWX users
 
-Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [weeWX](https://weeWX.com).
+Unlike general weather apps, which get information from third party websites, this app gets information from personal weather stations running [WeeWX](https://WeeWX.com).
 
 ## Installation
 
 ### Installing the Inigo Plugin
 
-First you'll need to jump to the [Inigo Plugin repository](https://github.com/evilbunny2008/InigoPlugin/) and install it in weeWX.
+First you'll need to jump to the [weewx-inigo extension](https://github.com/evilbunny2008/weewx-inigo/) repository and install it in WeeWX.
 
 ### Inigo-Settings.txt
 
 ```
-sudo wget -O /var/www/weewx/inigo-settings.txt https://github.com/evilbunny2008/InigoPlugin/raw/refs/heads/master/inigo-settings.txt
-sudo nano /var/www/weewx/inigo-settings.txt
+sudo wget -O /var/www/html/weewx/inigo-settings.txt https://github.com/evilbunny2008/InigoPlugin/raw/refs/heads/master/inigo-settings.txt
+sudo nano /var/www/html/weewx/inigo-settings.txt
 ```
 
 You need to change the inigo-settings.txt to provide details about your weather station. Full details are available [in the wiki](https://github.com/evilbunny2008/weeWXWeatherApp/wiki/InigoSettings.txt)
