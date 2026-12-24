@@ -3,7 +3,7 @@
 Install the [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) extension
 
 ```sh
-sudo weectl extension install -y https://github.com/evilbunny2008/AggregatedValues/archive/refs/tags/1.0.1.zip
+sudo weectl extension install -y https://github.com/evilbunny2008/AggregatedValues/archive/refs/tags/v1.2.1.zip
 ```
 
 Then modify your weewx.conf file, copy from the [weewx-sample.conf](https://github.com/evilbunny2008/AggregatedValues/blob/main/weewx-sample.conf) configuration stanza that exposes all currently supported values in the app.
@@ -11,14 +11,16 @@ Then modify your weewx.conf file, copy from the [weewx-sample.conf](https://gith
 Next, install the [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) extension, this tracks rain amounts between archive records.
 
 ```sh
-sudo weectl extension install -y https://github.com/evilbunny2008/SinceLastArchiveAccumulator/archive/refs/tags/0.0.2.zip
+sudo weectl extension install -y https://github.com/evilbunny2008/SinceLastArchiveAccumulator/archive/refs/tags/v0.0.6.zip
 ```
 
-Next, install the [MQTT Publish](https://github.com/evilbunny2008/MQTTPublish) extension
+Next, install the [MQTTPublishV2](https://github.com/evilbunny2008/MQTTPublishV2) extension
 
-```sudo weectl extension install -y https://github.com/evilbunny2008/MQTTPublish/archive/refs/tags/2.0.0.zip```
+```sh
+sudo weectl extension install -y https://github.com/evilbunny2008/MQTTPublishV2/archive/refs/tags/v2.2.0.zip
+```
 
-Then modify your weewx.conf file, copy from the [sample weewx.conf](https://github.com/evilbunny2008/MQTTPublish/blob/master/weewx-sample.conf) configuration stanza that exposes all currently supported values in the app.
+Then modify your weewx.conf file, copy from the [weewx-smaple.conf](https://github.com/evilbunny2008/MQTTPublishV2/blob/main/weewx-sample.conf) configuration stanza that exposes all currently supported values in the app.
 
 Then restart weeWX
 
